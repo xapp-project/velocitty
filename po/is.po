@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-05 15:38+0000\n"
-"PO-Revision-Date: 2026-10-18 10:01+0000\n"
+"PO-Revision-Date: 2026-11-23 18:23+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <is@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-16 12:02+0000\n"
-"X-Generator: Launchpad (build 72ba15af7e009b17d4aa1467977127ac8392a4de)\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
 
 #: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
 #: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
@@ -26,7 +26,7 @@ msgstr "Skjáhermir"
 
 #: data/org.x.velocitty.desktop.in:3
 msgid "Terminal Emulator"
-msgstr ""
+msgstr "Skjáhermir"
 
 #: data/org.x.velocitty.desktop.in:4
 msgid "Use the command line"
@@ -34,7 +34,7 @@ msgstr "Nota skipanalínuna"
 
 #: data/org.x.velocitty.desktop.in:10
 msgid "terminal;command;prompt;shell;console;ssh;"
-msgstr ""
+msgstr "skjáhermir;terminal;skipun;kvaðning;skel;útstöð;ssh;"
 
 #: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
 #: velocitty/tab.py:495 velocitty/window.py:95
@@ -52,7 +52,7 @@ msgstr "Heiti"
 
 #: velocitty/customize.py:29
 msgid "Command to run"
-msgstr ""
+msgstr "Skipun sem á að keyra"
 
 #: velocitty/customize.py:36
 msgid "No Color"
@@ -60,460 +60,461 @@ msgstr "Enginn litur"
 
 #: velocitty/customize.py:49 velocitty/custom_tabs_page.py:87
 msgid "Startup Tab"
-msgstr ""
+msgstr "Upphafsflipi"
 
 #: velocitty/customize.py:50 velocitty/custom_tabs_page.py:85
 msgid "Opens when the terminal launches"
-msgstr ""
+msgstr "Opnast þegar skjáhermir ræsist"
 
 #: velocitty/custom_tabs_page.py:19 velocitty/window.py:73
 msgid "Custom Tabs"
-msgstr ""
+msgstr "Sérsniðnir flipar"
 
 #: velocitty/custom_tabs_page.py:30
 msgid "Open"
-msgstr ""
+msgstr "Opna"
 
 #: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
 #: velocitty/shortcuts.py:29 velocitty/tab.py:503
 msgid "Select All"
-msgstr ""
+msgstr "Velja allt"
 
 #: velocitty/custom_tabs_page.py:78
 msgid "Already open"
-msgstr ""
+msgstr "Þegar opinn"
 
 #: velocitty/custom_tabs_page.py:90
 msgid "Remove"
-msgstr ""
+msgstr "Fjarlægja"
 
 #: velocitty/custom_tabs_page.py:131
 msgid "Select None"
-msgstr ""
+msgstr "Velja ekkert"
 
 #: velocitty/preferences.py:75 velocitty/preferences.py:85
 #: velocitty/shortcuts.py:22 velocitty/window.py:98
 msgid "Preferences"
-msgstr ""
+msgstr "Kjörstillingar"
 
 #: velocitty/preferences.py:101
 msgid "Appearance"
-msgstr ""
+msgstr "Útlit"
 
 #: velocitty/preferences.py:103
 msgid "Palette"
-msgstr ""
+msgstr "Litaspjald"
 
 #: velocitty/preferences.py:107
 msgid "Text"
-msgstr ""
+msgstr "Texti"
 
 #: velocitty/preferences.py:109
 msgid "Line Spacing"
-msgstr ""
+msgstr "Línubil"
 
 #: velocitty/preferences.py:110
 msgid "Column Spacing"
-msgstr ""
+msgstr "Bil milli dálka"
 
 #: velocitty/preferences.py:111
 msgid "Bright Colors for Bold"
-msgstr ""
+msgstr "Feitletraður texti í skærum litum"
 
 #: velocitty/preferences.py:116
 msgid "Windows and Tabs"
-msgstr ""
+msgstr "Gluggar og flipar"
 
 #: velocitty/preferences.py:117
 msgid "Windows"
-msgstr ""
+msgstr "Gluggar"
 
 #: velocitty/preferences.py:118
 msgid "Columns"
-msgstr ""
+msgstr "Dálkar"
 
 #: velocitty/preferences.py:119
 msgid "Rows"
-msgstr ""
+msgstr "Raðir"
 
 #: velocitty/preferences.py:120
 msgid "New Terminal Opens"
-msgstr ""
+msgstr "Nýr skjáhermir opnast"
 
 #: velocitty/preferences.py:121
 msgid "In a Tab"
-msgstr ""
+msgstr "Í flipa"
 
 #: velocitty/preferences.py:121
 msgid "In a Window"
-msgstr ""
+msgstr "Í glugga"
 
 #: velocitty/preferences.py:122 velocitty/preferences.py:128
 #: velocitty/preferences.py:171
 msgid "Shorten Paths"
-msgstr ""
+msgstr "Stytta slóðir"
 
 #: velocitty/preferences.py:123 velocitty/preferences.py:129
 #: velocitty/preferences.py:172
 msgid "Don't Shorten"
-msgstr ""
+msgstr "Ekki stytta"
 
 #: velocitty/preferences.py:123 velocitty/preferences.py:129
 #: velocitty/preferences.py:172
 msgid "Last Folder"
-msgstr ""
+msgstr "Síðasta mappan"
 
 #: velocitty/preferences.py:123 velocitty/preferences.py:129
 #: velocitty/preferences.py:172
 msgid "Last Two Folders"
-msgstr ""
+msgstr "Síðustu tvær möppurnar"
 
 #: velocitty/preferences.py:124 velocitty/preferences.py:130
 #: velocitty/preferences.py:173
 msgid "Last Three Folders"
-msgstr ""
+msgstr "Síðustu þrjár möppurnar"
 
 #: velocitty/preferences.py:127 velocitty/shortcuts.py:36
 msgid "Tabs"
-msgstr ""
+msgstr "Flipar"
 
 #: velocitty/preferences.py:131
 msgid "Highlight Running Commands"
-msgstr ""
+msgstr "Áherslulita keyrandi skipanir"
 
 #: velocitty/preferences.py:132
 msgid "Color the tab and the headerbar while a command is running"
-msgstr ""
+msgstr "Lita flipa og höfuðstiku þegar skipun er í gangi"
 
 #: velocitty/preferences.py:133
 msgid "Highlight Remote and Admin Sessions"
-msgstr ""
+msgstr "Áherslulita fjartengdar og stjórnunarsetur"
 
 #: velocitty/preferences.py:134
 msgid "Color the tab and the headerbar for remote and admin sessions"
 msgstr ""
+"Lita flipa og höfuðstiku þegar fjartengdar og stjórnunarsetur eru í gangi"
 
 #: velocitty/preferences.py:135
 msgid "Visual Bell"
-msgstr ""
+msgstr "Sjónræn bjalla"
 
 #: velocitty/preferences.py:136
 msgid "Flash the headerbar when a program rings the bell"
-msgstr ""
+msgstr "Blikka höfuðstiku þegar forrit hringir bjöllu"
 
 #: velocitty/preferences.py:140 velocitty/preferences.py:141
 msgid "Scrolling"
-msgstr ""
+msgstr "Skrun"
 
 #: velocitty/preferences.py:142
 msgid "Scrollbars"
-msgstr ""
+msgstr "Skrunstikur"
 
 #: velocitty/preferences.py:143
 msgid "Use System Scrollbars"
-msgstr ""
+msgstr "Nota skrunstikur kerfisins"
 
 #: velocitty/preferences.py:143
 msgid "Always Visible"
-msgstr ""
+msgstr "Alltaf sýnilegt"
 
 #: velocitty/preferences.py:143
 msgid "Hidden"
-msgstr ""
+msgstr "Falið"
 
 #: velocitty/preferences.py:144
 msgid "Scroll to the bottom when you press a key"
-msgstr ""
+msgstr "Skruna neðst þegar ýtt er á lykil"
 
 #: velocitty/preferences.py:145
 msgid "Scroll to the bottom when new output is printed"
-msgstr ""
+msgstr "Skruna neðst þegar nýtt úttak birtist"
 
 #: velocitty/preferences.py:146
 msgid "Limit the number of printed lines"
-msgstr ""
+msgstr "Takmarka fjölda birtra lína"
 
 #: velocitty/preferences.py:148
 msgid "Lines"
-msgstr ""
+msgstr "Línur"
 
 #: velocitty/preferences.py:153 velocitty/preferences.py:154
 #: velocitty/preferences.py:159
 msgid "Shell"
-msgstr ""
+msgstr "Skel"
 
 #: velocitty/preferences.py:155
 msgid "System Default"
-msgstr ""
+msgstr "Sjálfgefið í kerfinu"
 
 #: velocitty/preferences.py:161
 msgid "Startup Command"
-msgstr ""
+msgstr "Ræsiskipun"
 
 #: velocitty/preferences.py:162
 msgid "Command to run at start"
-msgstr ""
+msgstr "Skipun til að keyra í upphafi"
 
 #: velocitty/preferences.py:166
 msgid "Prompt"
-msgstr ""
+msgstr "Kvaðning"
 
 #: velocitty/preferences.py:167
 msgid "Cursor Shape"
-msgstr ""
+msgstr "Lögun bendils"
 
 #: velocitty/preferences.py:168
 msgid "Block"
-msgstr ""
+msgstr "Blokk"
 
 #: velocitty/preferences.py:168
 msgid "I-Beam"
-msgstr ""
+msgstr "I-biti"
 
 #: velocitty/preferences.py:168
 msgid "Underline"
-msgstr ""
+msgstr "Undirstrikun"
 
 #: velocitty/preferences.py:169
 msgid "Cursor Blinking"
-msgstr ""
+msgstr "Bendill blikkar"
 
 #: velocitty/preferences.py:170
 msgid "Follow System"
-msgstr ""
+msgstr "Fylgja stýrikerfi"
 
 #: velocitty/preferences.py:170
 msgid "Enabled"
-msgstr ""
+msgstr "Virkjað"
 
 #: velocitty/preferences.py:170
 msgid "Disabled"
-msgstr ""
+msgstr "Óvirkt"
 
 #: velocitty/preferences.py:174
 msgid "Only in new tabs"
-msgstr ""
+msgstr "Einungis í nýjum flipum"
 
 #: velocitty/preferences.py:182
 msgid "Use System _Font"
-msgstr ""
+msgstr "Nota letur kerfis"
 
 #: velocitty/preferences.py:195
 msgid "Font"
-msgstr ""
+msgstr "Letur"
 
 #: velocitty/preferences.py:202
 msgid "Select Font"
-msgstr ""
+msgstr "Veldu letur"
 
 #: velocitty/searchbar.py:26
 msgid "Search"
-msgstr ""
+msgstr "Leita"
 
 #: velocitty/searchbar.py:27
 msgid "Previous Match"
-msgstr ""
+msgstr "Fyrri samsvörun"
 
 #: velocitty/searchbar.py:28
 msgid "Next Match"
-msgstr ""
+msgstr "Næsta samsvörun"
 
 #: velocitty/searchbar.py:38
 msgid "Case Sensitive"
-msgstr ""
+msgstr "Háð há/lágstöfum"
 
 #: velocitty/searchbar.py:39
 msgid "Whole Word"
-msgstr ""
+msgstr "Heil orð"
 
 #: velocitty/searchbar.py:40
 msgid "Wrap Around"
-msgstr ""
+msgstr "Umbrjóta texta"
 
 #: velocitty/searchbar.py:41
 msgid "Regular Expression"
-msgstr ""
+msgstr "Regluleg segð"
 
 #: velocitty/searchbar.py:43
 msgid "Search Options"
-msgstr ""
+msgstr "Leitarvalmöguleikar"
 
 #: velocitty/searchbar.py:48
 msgid "Close"
-msgstr ""
+msgstr "Loka"
 
 #: velocitty/shortcuts.py:13
 msgid "General"
-msgstr ""
+msgstr "Almennt"
 
 #: velocitty/shortcuts.py:16
 msgid "Close Tab"
-msgstr ""
+msgstr "Loka flipa"
 
 #: velocitty/shortcuts.py:17
 msgid "Customize Tab"
-msgstr ""
+msgstr "Sérsníða flipa"
 
 #: velocitty/shortcuts.py:18
 msgid "View Custom Tabs"
-msgstr ""
+msgstr "Skoða sérsniðna flipa"
 
 #: velocitty/shortcuts.py:19
 msgid "View All Tabs"
-msgstr ""
+msgstr "Skoða alla flipa"
 
 #: velocitty/shortcuts.py:20
 msgid "Main Menu"
-msgstr ""
+msgstr "Aðalvalmynd"
 
 #: velocitty/shortcuts.py:21
 msgid "Full Screen"
-msgstr ""
+msgstr "Skjáfylli"
 
 #: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Flýtileiðir á lyklaborði"
 
 #: velocitty/shortcuts.py:24
 msgid "Quit"
-msgstr ""
+msgstr "Hætta"
 
 #: velocitty/shortcuts.py:27 velocitty/tab.py:498
 msgid "Copy"
-msgstr ""
+msgstr "Afrita"
 
 #: velocitty/shortcuts.py:28 velocitty/tab.py:500
 msgid "Paste"
-msgstr ""
+msgstr "Líma"
 
 #: velocitty/shortcuts.py:30
 msgid "Find"
-msgstr ""
+msgstr "Finna"
 
 #: velocitty/shortcuts.py:31
 msgid "Context Menu"
-msgstr ""
+msgstr "Samhengisvalmynd"
 
 #: velocitty/shortcuts.py:32 velocitty/window.py:432
 msgid "Zoom In"
-msgstr ""
+msgstr "Renna að"
 
 #: velocitty/shortcuts.py:33 velocitty/window.py:430
 msgid "Zoom Out"
-msgstr ""
+msgstr "Renna frá"
 
 #: velocitty/shortcuts.py:34 velocitty/window.py:434
 msgid "Reset Zoom"
-msgstr ""
+msgstr "Endurstilla aðdrátt"
 
 #: velocitty/shortcuts.py:37
 msgid "Previous Tab"
-msgstr ""
+msgstr "Fyrri flipi"
 
 #: velocitty/shortcuts.py:38
 msgid "Next Tab"
-msgstr ""
+msgstr "Næsti flipi"
 
 #: velocitty/shortcuts.py:39
 msgid "Last Active Tab"
-msgstr ""
+msgstr "Síðasti virki flipi"
 
 #: velocitty/shortcuts.py:40
 msgid "Move Tab Left"
-msgstr ""
+msgstr "Færa flipa til vinstri"
 
 #: velocitty/shortcuts.py:41
 msgid "Move Tab Right"
-msgstr ""
+msgstr "Færa flipa til hægri"
 
 #: velocitty/shortcuts.py:42
 msgid "Switch to Tab 1"
-msgstr ""
+msgstr "Skipta yfir í flipa 1"
 
 #: velocitty/shortcuts.py:43
 msgid "Switch to Tab 2"
-msgstr ""
+msgstr "Skipta yfir í flipa 2"
 
 #: velocitty/shortcuts.py:44
 msgid "Switch to Tab 3"
-msgstr ""
+msgstr "Skipta yfir í flipa 3"
 
 #: velocitty/shortcuts.py:45
 msgid "Switch to Tab 4"
-msgstr ""
+msgstr "Skipta yfir í flipa 4"
 
 #: velocitty/shortcuts.py:46
 msgid "Switch to Tab 5"
-msgstr ""
+msgstr "Skipta yfir í flipa 5"
 
 #: velocitty/shortcuts.py:47
 msgid "Switch to Tab 6"
-msgstr ""
+msgstr "Skipta yfir í flipa 6"
 
 #: velocitty/shortcuts.py:48
 msgid "Switch to Tab 7"
-msgstr ""
+msgstr "Skipta yfir í flipa 7"
 
 #: velocitty/shortcuts.py:49
 msgid "Switch to Tab 8"
-msgstr ""
+msgstr "Skipta yfir í flipa 8"
 
 #: velocitty/shortcuts.py:50
 msgid "Switch to Tab 9"
-msgstr ""
+msgstr "Skipta yfir í flipa 9"
 
 #: velocitty/shortcuts.py:51
 msgid "Switch to Tab 10"
-msgstr ""
+msgstr "Skipta yfir í flipa 10"
 
 #: velocitty/tab.py:491
 msgid "Open Link"
-msgstr ""
+msgstr "Opna tengil"
 
 #: velocitty/tab.py:499
 msgid "Copy Last Output"
-msgstr ""
+msgstr "Afrita síðasta úttak"
 
 #: velocitty/tab.py:504
 msgid "Find…"
-msgstr ""
+msgstr "Finna…"
 
 #: velocitty/window.py:79
 msgid "Leave Full Screen"
-msgstr ""
+msgstr "Fara úr skjáfylli"
 
 #: velocitty/window.py:100
 msgid "About"
-msgstr ""
+msgstr "Um hugbúnaðinn"
 
 #: velocitty/window.py:244
 msgid "Close Tab?"
-msgstr ""
+msgstr "Loka flipa?"
 
 #: velocitty/window.py:258
 msgid "Some processes are still running."
-msgstr ""
+msgstr "Nokkur ferli eru enn í gangi."
 
 #: velocitty/window.py:259
 msgid "_Cancel"
-msgstr ""
+msgstr "_Hætta við"
 
 #: velocitty/window.py:260
 msgid "_Close"
-msgstr ""
+msgstr "L_oka"
 
 #: velocitty/window.py:404
 msgid "Follow System Style"
-msgstr ""
+msgstr "Fylgja stíl kerfis"
 
 #: velocitty/window.py:405
 msgid "Light Style"
-msgstr ""
+msgstr "Ljós stíll"
 
 #: velocitty/window.py:406
 msgid "Dark Style"
-msgstr ""
+msgstr "Dökkur stíll"
 
 #: velocitty/window.py:610
 msgid "Close Window?"
-msgstr ""
+msgstr "Loka glugga?"

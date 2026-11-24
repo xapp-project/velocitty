@@ -3,14 +3,14 @@ msgstr ""
 "Project-Id-Version: velo\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-05 15:38+0000\n"
-"PO-Revision-Date: 2026-10-29 20:03+0000\n"
+"PO-Revision-Date: 2026-11-17 16:05+0000\n"
 "Last-Translator: K9 <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-16 12:02+0000\n"
-"X-Generator: Launchpad (build 72ba15af7e009b17d4aa1467977127ac8392a4de)\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
 "Language: lv\n"
 
 #: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
@@ -183,11 +183,12 @@ msgstr "Izkrāsot cilni un galvenes joslu, kamēr komanda darbojas"
 
 #: velocitty/preferences.py:133
 msgid "Highlight Remote and Admin Sessions"
-msgstr ""
+msgstr "Izvēlēties attālās un administratora sesijas"
 
 #: velocitty/preferences.py:134
 msgid "Color the tab and the headerbar for remote and admin sessions"
 msgstr ""
+"Iekrāso cilni un galvenes joslu attālinātajām un administratora sesijām"
 
 #: velocitty/preferences.py:135
 msgid "Visual Bell"
@@ -464,7 +465,7 @@ msgstr "Pārslēgties uz 10. cilni"
 
 #: velocitty/tab.py:491
 msgid "Open Link"
-msgstr ""
+msgstr "Atvērt saiti"
 
 #: velocitty/tab.py:499
 msgid "Copy Last Output"

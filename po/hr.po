@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-05 15:38+0000\n"
-"PO-Revision-Date: 2026-10-22 19:06+0000\n"
+"PO-Revision-Date: 2026-11-19 10:31+0000\n"
 "Last-Translator: Niko Košćina <nikokoscina@icloud.com>\n"
 "Language-Team: Croatian <hr@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-16 12:02+0000\n"
-"X-Generator: Launchpad (build 72ba15af7e009b17d4aa1467977127ac8392a4de)\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
 
 #: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
 #: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
@@ -34,7 +34,7 @@ msgstr "Koristi naredbeni redak"
 
 #: data/org.x.velocitty.desktop.in:10
 msgid "terminal;command;prompt;shell;console;ssh;"
-msgstr ""
+msgstr "terminal;naredba;upit;shell;konzola;ssh;"
 
 #: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
 #: velocitty/tab.py:495 velocitty/window.py:95
@@ -142,11 +142,11 @@ msgstr ""
 
 #: velocitty/preferences.py:121
 msgid "In a Tab"
-msgstr ""
+msgstr "U kartici"
 
 #: velocitty/preferences.py:121
 msgid "In a Window"
-msgstr ""
+msgstr "U prozoru"
 
 #: velocitty/preferences.py:122 velocitty/preferences.py:128
 #: velocitty/preferences.py:171

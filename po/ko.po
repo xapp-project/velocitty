@@ -1,0 +1,519 @@
+# Korean translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-11-05 15:38+0000\n"
+"PO-Revision-Date: 2026-11-18 14:22+0000\n"
+"Last-Translator: Jung-Kyu Park <bagjunggyu@gmail.com>\n"
+"Language-Team: Korean <ko@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
+#: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
+#: velocitty/tab.py:391 velocitty/window.py:49 velocitty/window.py:68
+#: velocitty/window.py:128 velocitty/window.py:175
+msgid "Terminal"
+msgstr "터미널"
+
+#: data/org.x.velocitty.desktop.in:3
+msgid "Terminal Emulator"
+msgstr "터미널 에뮬레이터"
+
+#: data/org.x.velocitty.desktop.in:4
+msgid "Use the command line"
+msgstr "명령어를 사용합니다"
+
+#: data/org.x.velocitty.desktop.in:10
+msgid "terminal;command;prompt;shell;console;ssh;"
+msgstr "터미널;명령어;프롬프트;셸;콘솔;ssh;"
+
+#: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
+#: velocitty/tab.py:495 velocitty/window.py:95
+msgid "New Window"
+msgstr "새 창"
+
+#: data/org.x.velocitty.desktop.in:22 velocitty/shortcuts.py:14
+#: velocitty/tab.py:494 velocitty/window.py:70 velocitty/window.py:94
+msgid "New Tab"
+msgstr "새 탭"
+
+#: velocitty/customize.py:24
+msgid "Name"
+msgstr "이름"
+
+#: velocitty/customize.py:29
+msgid "Command to run"
+msgstr "실행 명령어"
+
+#: velocitty/customize.py:36
+msgid "No Color"
+msgstr "색 없음"
+
+#: velocitty/customize.py:49 velocitty/custom_tabs_page.py:87
+msgid "Startup Tab"
+msgstr "시작 탭"
+
+#: velocitty/customize.py:50 velocitty/custom_tabs_page.py:85
+msgid "Opens when the terminal launches"
+msgstr "터미널 실행하면 열기"
+
+#: velocitty/custom_tabs_page.py:19 velocitty/window.py:73
+msgid "Custom Tabs"
+msgstr "커스텀 탭"
+
+#: velocitty/custom_tabs_page.py:30
+msgid "Open"
+msgstr "열기"
+
+#: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
+#: velocitty/shortcuts.py:29 velocitty/tab.py:503
+msgid "Select All"
+msgstr "모두 선택"
+
+#: velocitty/custom_tabs_page.py:78
+msgid "Already open"
+msgstr "이미 열림"
+
+#: velocitty/custom_tabs_page.py:90
+msgid "Remove"
+msgstr "제거"
+
+#: velocitty/custom_tabs_page.py:131
+msgid "Select None"
+msgstr "선택하지 않음"
+
+#: velocitty/preferences.py:75 velocitty/preferences.py:85
+#: velocitty/shortcuts.py:22 velocitty/window.py:98
+msgid "Preferences"
+msgstr "설정"
+
+#: velocitty/preferences.py:101
+msgid "Appearance"
+msgstr "꾸미기"
+
+#: velocitty/preferences.py:103
+msgid "Palette"
+msgstr "팔레트"
+
+#: velocitty/preferences.py:107
+msgid "Text"
+msgstr "텍스트"
+
+#: velocitty/preferences.py:109
+msgid "Line Spacing"
+msgstr "줄 간격"
+
+#: velocitty/preferences.py:110
+msgid "Column Spacing"
+msgstr "열 간격"
+
+#: velocitty/preferences.py:111
+msgid "Bright Colors for Bold"
+msgstr "볼드체에 밝은 색 적용"
+
+#: velocitty/preferences.py:116
+msgid "Windows and Tabs"
+msgstr "창과 탭"
+
+#: velocitty/preferences.py:117
+msgid "Windows"
+msgstr "창"
+
+#: velocitty/preferences.py:118
+msgid "Columns"
+msgstr "열"
+
+#: velocitty/preferences.py:119
+msgid "Rows"
+msgstr "행"
+
+#: velocitty/preferences.py:120
+msgid "New Terminal Opens"
+msgstr "새 터미널 열기"
+
+#: velocitty/preferences.py:121
+msgid "In a Tab"
+msgstr "탭으로 열기"
+
+#: velocitty/preferences.py:121
+msgid "In a Window"
+msgstr "창으로 열기"
+
+#: velocitty/preferences.py:122 velocitty/preferences.py:128
+#: velocitty/preferences.py:171
+msgid "Shorten Paths"
+msgstr "경로 줄이기"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Don't Shorten"
+msgstr "줄이지 않음"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Last Folder"
+msgstr "마지막 폴더"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Last Two Folders"
+msgstr "마지막 두 폴더"
+
+#: velocitty/preferences.py:124 velocitty/preferences.py:130
+#: velocitty/preferences.py:173
+msgid "Last Three Folders"
+msgstr "마지막 세 폴더"
+
+#: velocitty/preferences.py:127 velocitty/shortcuts.py:36
+msgid "Tabs"
+msgstr "탭"
+
+#: velocitty/preferences.py:131
+msgid "Highlight Running Commands"
+msgstr "실행 중인 명령어 강조 표시"
+
+#: velocitty/preferences.py:132
+msgid "Color the tab and the headerbar while a command is running"
+msgstr "명령어가 실행되는 동안 탭과 제목 표시줄에 색상 표시"
+
+#: velocitty/preferences.py:133
+msgid "Highlight Remote and Admin Sessions"
+msgstr "원격 및 관리자 세션 강조 표시"
+
+#: velocitty/preferences.py:134
+msgid "Color the tab and the headerbar for remote and admin sessions"
+msgstr "원격 및 관리자 세션의 탭과 제목 표시줄에 색상 표시"
+
+#: velocitty/preferences.py:135
+msgid "Visual Bell"
+msgstr "화면 깜빡임"
+
+#: velocitty/preferences.py:136
+msgid "Flash the headerbar when a program rings the bell"
+msgstr "프로그램에서 경고음을 울릴 때 제목 표시줄을 깜빡입니다"
+
+#: velocitty/preferences.py:140 velocitty/preferences.py:141
+msgid "Scrolling"
+msgstr "스크롤"
+
+#: velocitty/preferences.py:142
+msgid "Scrollbars"
+msgstr "스크롤바"
+
+#: velocitty/preferences.py:143
+msgid "Use System Scrollbars"
+msgstr "시스템 스크롤 사용"
+
+#: velocitty/preferences.py:143
+msgid "Always Visible"
+msgstr "항상 보이기"
+
+#: velocitty/preferences.py:143
+msgid "Hidden"
+msgstr "숨김"
+
+#: velocitty/preferences.py:144
+msgid "Scroll to the bottom when you press a key"
+msgstr "키를 누르면 맨 아래로 스크롤"
+
+#: velocitty/preferences.py:145
+msgid "Scroll to the bottom when new output is printed"
+msgstr "새로운 출력이 표시되면 맨 아래로 스크롤"
+
+#: velocitty/preferences.py:146
+msgid "Limit the number of printed lines"
+msgstr "출력 줄 수 제한"
+
+#: velocitty/preferences.py:148
+msgid "Lines"
+msgstr "줄"
+
+#: velocitty/preferences.py:153 velocitty/preferences.py:154
+#: velocitty/preferences.py:159
+msgid "Shell"
+msgstr "셸"
+
+#: velocitty/preferences.py:155
+msgid "System Default"
+msgstr "시스템 기본값"
+
+#: velocitty/preferences.py:161
+msgid "Startup Command"
+msgstr "시작 명령어"
+
+#: velocitty/preferences.py:162
+msgid "Command to run at start"
+msgstr "시작할 때 실행할 명령어"
+
+#: velocitty/preferences.py:166
+msgid "Prompt"
+msgstr "프롬프트"
+
+#: velocitty/preferences.py:167
+msgid "Cursor Shape"
+msgstr "커서 모양"
+
+#: velocitty/preferences.py:168
+msgid "Block"
+msgstr "블록"
+
+#: velocitty/preferences.py:168
+msgid "I-Beam"
+msgstr "I 빔"
+
+#: velocitty/preferences.py:168
+msgid "Underline"
+msgstr "밑줄"
+
+#: velocitty/preferences.py:169
+msgid "Cursor Blinking"
+msgstr "커서 깜빡임"
+
+#: velocitty/preferences.py:170
+msgid "Follow System"
+msgstr "시스템 설정 따르기"
+
+#: velocitty/preferences.py:170
+msgid "Enabled"
+msgstr "사용함"
+
+#: velocitty/preferences.py:170
+msgid "Disabled"
+msgstr "사용 안 함"
+
+#: velocitty/preferences.py:174
+msgid "Only in new tabs"
+msgstr "새 탭으로 만"
+
+#: velocitty/preferences.py:182
+msgid "Use System _Font"
+msgstr "시스템 글꼴 사용(_F)"
+
+#: velocitty/preferences.py:195
+msgid "Font"
+msgstr "글꼴"
+
+#: velocitty/preferences.py:202
+msgid "Select Font"
+msgstr "글꼴 선택"
+
+#: velocitty/searchbar.py:26
+msgid "Search"
+msgstr "검색"
+
+#: velocitty/searchbar.py:27
+msgid "Previous Match"
+msgstr "이전 짝"
+
+#: velocitty/searchbar.py:28
+msgid "Next Match"
+msgstr "다음 짝"
+
+#: velocitty/searchbar.py:38
+msgid "Case Sensitive"
+msgstr "대소문자 구분"
+
+#: velocitty/searchbar.py:39
+msgid "Whole Word"
+msgstr "단어 전체"
+
+#: velocitty/searchbar.py:40
+msgid "Wrap Around"
+msgstr "순환 검색"
+
+#: velocitty/searchbar.py:41
+msgid "Regular Expression"
+msgstr "정규 표현식"
+
+#: velocitty/searchbar.py:43
+msgid "Search Options"
+msgstr "검색 옵션"
+
+#: velocitty/searchbar.py:48
+msgid "Close"
+msgstr "닫기"
+
+#: velocitty/shortcuts.py:13
+msgid "General"
+msgstr "일반"
+
+#: velocitty/shortcuts.py:16
+msgid "Close Tab"
+msgstr "탭 닫기"
+
+#: velocitty/shortcuts.py:17
+msgid "Customize Tab"
+msgstr "탭 사용자화"
+
+#: velocitty/shortcuts.py:18
+msgid "View Custom Tabs"
+msgstr "커스텀 탭 보기"
+
+#: velocitty/shortcuts.py:19
+msgid "View All Tabs"
+msgstr "모든 탭 보기"
+
+#: velocitty/shortcuts.py:20
+msgid "Main Menu"
+msgstr "주 메뉴"
+
+#: velocitty/shortcuts.py:21
+msgid "Full Screen"
+msgstr "전체 화면"
+
+#: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
+msgid "Keyboard Shortcuts"
+msgstr "키보드 단축키"
+
+#: velocitty/shortcuts.py:24
+msgid "Quit"
+msgstr "끝내기"
+
+#: velocitty/shortcuts.py:27 velocitty/tab.py:498
+msgid "Copy"
+msgstr "복사하기"
+
+#: velocitty/shortcuts.py:28 velocitty/tab.py:500
+msgid "Paste"
+msgstr "붙여넣기"
+
+#: velocitty/shortcuts.py:30
+msgid "Find"
+msgstr "찾기"
+
+#: velocitty/shortcuts.py:31
+msgid "Context Menu"
+msgstr "컨텍스트 메뉴"
+
+#: velocitty/shortcuts.py:32 velocitty/window.py:432
+msgid "Zoom In"
+msgstr "확대"
+
+#: velocitty/shortcuts.py:33 velocitty/window.py:430
+msgid "Zoom Out"
+msgstr "축소"
+
+#: velocitty/shortcuts.py:34 velocitty/window.py:434
+msgid "Reset Zoom"
+msgstr "확대/축소 초기화"
+
+#: velocitty/shortcuts.py:37
+msgid "Previous Tab"
+msgstr "이전 탭"
+
+#: velocitty/shortcuts.py:38
+msgid "Next Tab"
+msgstr "다음 탭"
+
+#: velocitty/shortcuts.py:39
+msgid "Last Active Tab"
+msgstr "마지막 활성 탭"
+
+#: velocitty/shortcuts.py:40
+msgid "Move Tab Left"
+msgstr "왼쪽으로 탭 옮기기"
+
+#: velocitty/shortcuts.py:41
+msgid "Move Tab Right"
+msgstr "오른쪽으로 탭 옮기기"
+
+#: velocitty/shortcuts.py:42
+msgid "Switch to Tab 1"
+msgstr "탭 1로 가기"
+
+#: velocitty/shortcuts.py:43
+msgid "Switch to Tab 2"
+msgstr "탭 2로 가기"
+
+#: velocitty/shortcuts.py:44
+msgid "Switch to Tab 3"
+msgstr "탭 3으로 가기"
+
+#: velocitty/shortcuts.py:45
+msgid "Switch to Tab 4"
+msgstr "탭 4로 가기"
+
+#: velocitty/shortcuts.py:46
+msgid "Switch to Tab 5"
+msgstr "탭 5로 가기"
+
+#: velocitty/shortcuts.py:47
+msgid "Switch to Tab 6"
+msgstr "탭 6으로 가기"
+
+#: velocitty/shortcuts.py:48
+msgid "Switch to Tab 7"
+msgstr "탭 7로 가기"
+
+#: velocitty/shortcuts.py:49
+msgid "Switch to Tab 8"
+msgstr "탭 8로 가기"
+
+#: velocitty/shortcuts.py:50
+msgid "Switch to Tab 9"
+msgstr "탭 9로 가기"
+
+#: velocitty/shortcuts.py:51
+msgid "Switch to Tab 10"
+msgstr "탭 10으로 가기"
+
+#: velocitty/tab.py:491
+msgid "Open Link"
+msgstr "링크 열기"
+
+#: velocitty/tab.py:499
+msgid "Copy Last Output"
+msgstr "마지막 출력 복사"
+
+#: velocitty/tab.py:504
+msgid "Find…"
+msgstr "찾기…"
+
+#: velocitty/window.py:79
+msgid "Leave Full Screen"
+msgstr "전체 화면 나가기"
+
+#: velocitty/window.py:100
+msgid "About"
+msgstr "정보"
+
+#: velocitty/window.py:244
+msgid "Close Tab?"
+msgstr "탭을 닫을까요?"
+
+#: velocitty/window.py:258
+msgid "Some processes are still running."
+msgstr "일부 프로세스가 여전히 실행 중입니다."
+
+#: velocitty/window.py:259
+msgid "_Cancel"
+msgstr "취소(_C)"
+
+#: velocitty/window.py:260
+msgid "_Close"
+msgstr "닫기(_C)"
+
+#: velocitty/window.py:404
+msgid "Follow System Style"
+msgstr "시스템 스타일 따르기"
+
+#: velocitty/window.py:405
+msgid "Light Style"
+msgstr "밝은 스타일"
+
+#: velocitty/window.py:406
+msgid "Dark Style"
+msgstr "어두운 스타일"
+
+#: velocitty/window.py:610
+msgid "Close Window?"
+msgstr "창을 닫을까요?"
