@@ -81,7 +81,7 @@ The dependencies are listed below (using debian pkg names, names may be differen
 ```text
 gir1.2-adw-1
 gir1.2-gtk-4.0
-gir1.2-vte-3.91
+gir1.2-vte-3.91 (>= 0.78)
 python3-gi
 python3-setproctitle
 python3-xapp
