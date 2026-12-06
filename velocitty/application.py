@@ -263,8 +263,9 @@ class TermApp(Adw.Application):
 def with_command_option(argv):
     """The command follows -e, --command or --, and as with xterm the rest of the line belongs to
     it: that part must not be parsed as options. It is folded into one --command= option, quoted
-    for do_command_line to split. A single argument with spaces in it is a whole command line
-    already (that is gnome-terminal's -e)."""
+    for do_command_line to split. What follows -- is taken as it is. After -e or --command, a
+    single argument with spaces in it is a whole command line already (that is gnome-terminal's
+    -e)."""
     for i, arg in enumerate(argv[1:], 1):
         if arg not in ("-e", "--command", "--") and not arg.startswith("--command="):
             continue
@@ -273,7 +274,8 @@ def with_command_option(argv):
             command.insert(0, arg[len("--command="):])
         if not command:
             return argv[:i]
-        return argv[:i] + ["--command=" + (shlex.join(command) if len(command) > 1 else command[0])]
+        verbatim = arg == "--" or len(command) > 1
+        return argv[:i] + ["--command=" + (shlex.join(command) if verbatim else command[0])]
     return argv
 
 

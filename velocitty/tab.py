@@ -124,7 +124,7 @@ class TermTab(Gtk.Overlay):
                 "PROMPT_DIRTRIM=%d" % self.settings.get_int("prompt-folders")]
         self.terminal.spawn_async(
             Vte.PtyFlags.DEFAULT, cwd or GLib.get_home_dir(), command or self.shell_argv(), env,
-            GLib.SpawnFlags.DEFAULT, None, None, -1, None, self.on_spawned)
+            GLib.SpawnFlags.SEARCH_PATH_FROM_ENVP, None, None, -1, None, self.on_spawned)
         GLib.timeout_add(500, self.poll)
 
     def do_grab_focus(self):
@@ -298,7 +298,9 @@ class TermTab(Gtk.Overlay):
         if pty is not None:
             # Kill whatever is running in the shell
             try:
-                os.killpg(os.tcgetpgrp(pty.get_fd()), signal.SIGHUP)
+                pgid = os.tcgetpgrp(pty.get_fd())
+                if pgid > 0:
+                    os.killpg(pgid, signal.SIGHUP)
             except OSError:
                 pass
         if self.shell_pid:
@@ -322,6 +324,12 @@ class TermTab(Gtk.Overlay):
         return GLib.SOURCE_REMOVE
 
     def on_spawned(self, terminal, pid, error):
+        if error or pid <= 0:
+            self.shell_pid = None
+            self.pending_command = ""
+            if error:
+                terminal.feed((error.message + "\r\n").encode())
+            return
         self.shell_pid = pid
         # The shell starts once, so its startup files are read once. The command is typed when the
         # first prompt is shown, or after a while for a shell that doesn't tell us
