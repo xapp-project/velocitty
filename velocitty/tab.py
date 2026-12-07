@@ -85,7 +85,9 @@ class TermTab(Gtk.Overlay):
 
         self.terminal.connect("child-exited", self.on_child_exited)
         self.terminal.connect("notify::window-title", lambda *_: self.update_title())
-        self.terminal.connect("termprop-changed::vte.shell.precmd", self.on_precmd)
+        # Termprops are new in VTE 0.78. Without them the command is typed after a while instead
+        if (Vte.get_major_version(), Vte.get_minor_version()) >= (0, 78):
+            self.terminal.connect("termprop-changed::vte.shell.precmd", self.on_precmd)
 
         scroll = Gtk.EventControllerScroll(flags=Gtk.EventControllerScrollFlags.VERTICAL)
         scroll.set_propagation_phase(Gtk.PropagationPhase.CAPTURE)
