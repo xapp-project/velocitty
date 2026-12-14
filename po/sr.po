@@ -1,0 +1,521 @@
+# Serbian translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-11-05 15:38+0000\n"
+"PO-Revision-Date: 2026-12-06 19:08+0000\n"
+"Last-Translator: Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
+"Language-Team: Serbian <sr@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
+#: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
+#: velocitty/tab.py:391 velocitty/window.py:49 velocitty/window.py:68
+#: velocitty/window.py:128 velocitty/window.py:175
+msgid "Terminal"
+msgstr "Терминал"
+
+#: data/org.x.velocitty.desktop.in:3
+msgid "Terminal Emulator"
+msgstr "Опонашавач терминала"
+
+#: data/org.x.velocitty.desktop.in:4
+msgid "Use the command line"
+msgstr "Користите линију наредби"
+
+#: data/org.x.velocitty.desktop.in:10
+msgid "terminal;command;prompt;shell;console;ssh;"
+msgstr ""
+"терминал;наредба;упит;шкољка;конзола;безбедна "
+"шкољка;terminal;command;prompt;shell;console;ssh;"
+
+#: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
+#: velocitty/tab.py:495 velocitty/window.py:95
+msgid "New Window"
+msgstr "Нови прозор"
+
+#: data/org.x.velocitty.desktop.in:22 velocitty/shortcuts.py:14
+#: velocitty/tab.py:494 velocitty/window.py:70 velocitty/window.py:94
+msgid "New Tab"
+msgstr "Нова картица"
+
+#: velocitty/customize.py:24
+msgid "Name"
+msgstr "Назив"
+
+#: velocitty/customize.py:29
+msgid "Command to run"
+msgstr "Наредба за извршење"
+
+#: velocitty/customize.py:36
+msgid "No Color"
+msgstr "Без боје"
+
+#: velocitty/customize.py:49 velocitty/custom_tabs_page.py:87
+msgid "Startup Tab"
+msgstr "Почетна картица"
+
+#: velocitty/customize.py:50 velocitty/custom_tabs_page.py:85
+msgid "Opens when the terminal launches"
+msgstr "Отвара се приликом покретања терминала"
+
+#: velocitty/custom_tabs_page.py:19 velocitty/window.py:73
+msgid "Custom Tabs"
+msgstr "Произвољне картице"
+
+#: velocitty/custom_tabs_page.py:30
+msgid "Open"
+msgstr "Отвори"
+
+#: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
+#: velocitty/shortcuts.py:29 velocitty/tab.py:503
+msgid "Select All"
+msgstr "Изабери све"
+
+#: velocitty/custom_tabs_page.py:78
+msgid "Already open"
+msgstr "Већ отворено"
+
+#: velocitty/custom_tabs_page.py:90
+msgid "Remove"
+msgstr "Уклони"
+
+#: velocitty/custom_tabs_page.py:131
+msgid "Select None"
+msgstr "Поништи избор"
+
+#: velocitty/preferences.py:75 velocitty/preferences.py:85
+#: velocitty/shortcuts.py:22 velocitty/window.py:98
+msgid "Preferences"
+msgstr "Поставке"
+
+#: velocitty/preferences.py:101
+msgid "Appearance"
+msgstr "Изглед"
+
+#: velocitty/preferences.py:103
+msgid "Palette"
+msgstr "Палета"
+
+#: velocitty/preferences.py:107
+msgid "Text"
+msgstr "Текст"
+
+#: velocitty/preferences.py:109
+msgid "Line Spacing"
+msgstr "Размак редова"
+
+#: velocitty/preferences.py:110
+msgid "Column Spacing"
+msgstr "Размак колона"
+
+#: velocitty/preferences.py:111
+msgid "Bright Colors for Bold"
+msgstr "Светле боје за подебљано"
+
+#: velocitty/preferences.py:116
+msgid "Windows and Tabs"
+msgstr "Прозори и картице"
+
+#: velocitty/preferences.py:117
+msgid "Windows"
+msgstr "Прозори"
+
+#: velocitty/preferences.py:118
+msgid "Columns"
+msgstr "Колоне"
+
+#: velocitty/preferences.py:119
+msgid "Rows"
+msgstr "Редови"
+
+#: velocitty/preferences.py:120
+msgid "New Terminal Opens"
+msgstr "Нови терминал се отвара"
+
+#: velocitty/preferences.py:121
+msgid "In a Tab"
+msgstr "На картици"
+
+#: velocitty/preferences.py:121
+msgid "In a Window"
+msgstr "У прозору"
+
+#: velocitty/preferences.py:122 velocitty/preferences.py:128
+#: velocitty/preferences.py:171
+msgid "Shorten Paths"
+msgstr "Скраћене путање"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Don't Shorten"
+msgstr "Не скраћуј"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Last Folder"
+msgstr "Последња фасцикла"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Last Two Folders"
+msgstr "Последње две фасцикле"
+
+#: velocitty/preferences.py:124 velocitty/preferences.py:130
+#: velocitty/preferences.py:173
+msgid "Last Three Folders"
+msgstr "Последње три фасцикле"
+
+#: velocitty/preferences.py:127 velocitty/shortcuts.py:36
+msgid "Tabs"
+msgstr "Кратице"
+
+#: velocitty/preferences.py:131
+msgid "Highlight Running Commands"
+msgstr "Истакни покренуте наредбе"
+
+#: velocitty/preferences.py:132
+msgid "Color the tab and the headerbar while a command is running"
+msgstr "Обоји картицу и насловну траку када је наредба покренута"
+
+#: velocitty/preferences.py:133
+msgid "Highlight Remote and Admin Sessions"
+msgstr "Истакни удаљене и сесије админа"
+
+#: velocitty/preferences.py:134
+msgid "Color the tab and the headerbar for remote and admin sessions"
+msgstr "Обоји картицу и насловну траку за удаљене и сесије админа"
+
+#: velocitty/preferences.py:135
+msgid "Visual Bell"
+msgstr "Визуелно звоно"
+
+#: velocitty/preferences.py:136
+msgid "Flash the headerbar when a program rings the bell"
+msgstr "Трепни насловном траком када програм зазвони звонце"
+
+#: velocitty/preferences.py:140 velocitty/preferences.py:141
+msgid "Scrolling"
+msgstr "Премицање"
+
+#: velocitty/preferences.py:142
+msgid "Scrollbars"
+msgstr "Траке премицања"
+
+#: velocitty/preferences.py:143
+msgid "Use System Scrollbars"
+msgstr "Користи системске траке премицања"
+
+#: velocitty/preferences.py:143
+msgid "Always Visible"
+msgstr "Увек видљиво"
+
+#: velocitty/preferences.py:143
+msgid "Hidden"
+msgstr "Сакривено"
+
+#: velocitty/preferences.py:144
+msgid "Scroll to the bottom when you press a key"
+msgstr "Премакни на дно при притиску на тастер"
+
+#: velocitty/preferences.py:145
+msgid "Scroll to the bottom when new output is printed"
+msgstr "Премакни на дно када се испише нови испис"
+
+#: velocitty/preferences.py:146
+msgid "Limit the number of printed lines"
+msgstr "Ограничи број исписаних редова"
+
+#: velocitty/preferences.py:148
+msgid "Lines"
+msgstr "Редови"
+
+#: velocitty/preferences.py:153 velocitty/preferences.py:154
+#: velocitty/preferences.py:159
+msgid "Shell"
+msgstr "Љуска"
+
+#: velocitty/preferences.py:155
+msgid "System Default"
+msgstr "Основна система"
+
+#: velocitty/preferences.py:161
+msgid "Startup Command"
+msgstr "Наредба покретања"
+
+#: velocitty/preferences.py:162
+msgid "Command to run at start"
+msgstr "Наредба за покретање при покретању"
+
+#: velocitty/preferences.py:166
+msgid "Prompt"
+msgstr "Упит"
+
+#: velocitty/preferences.py:167
+msgid "Cursor Shape"
+msgstr "Облик курсора"
+
+#: velocitty/preferences.py:168
+msgid "Block"
+msgstr "Блок"
+
+#: velocitty/preferences.py:168
+msgid "I-Beam"
+msgstr "Усправна цртица"
+
+#: velocitty/preferences.py:168
+msgid "Underline"
+msgstr "Подвучено"
+
+#: velocitty/preferences.py:169
+msgid "Cursor Blinking"
+msgstr "Трепћући курсор"
+
+#: velocitty/preferences.py:170
+msgid "Follow System"
+msgstr "Прати систем"
+
+#: velocitty/preferences.py:170
+msgid "Enabled"
+msgstr "Укључено"
+
+#: velocitty/preferences.py:170
+msgid "Disabled"
+msgstr "Искључено"
+
+#: velocitty/preferences.py:174
+msgid "Only in new tabs"
+msgstr "Само на новим картицама"
+
+#: velocitty/preferences.py:182
+msgid "Use System _Font"
+msgstr "Користи слова _система"
+
+#: velocitty/preferences.py:195
+msgid "Font"
+msgstr "Слова"
+
+#: velocitty/preferences.py:202
+msgid "Select Font"
+msgstr "Изабери слова"
+
+#: velocitty/searchbar.py:26
+msgid "Search"
+msgstr "Претрага"
+
+#: velocitty/searchbar.py:27
+msgid "Previous Match"
+msgstr "Претходно поклапање"
+
+#: velocitty/searchbar.py:28
+msgid "Next Match"
+msgstr "Следеће подударање"
+
+#: velocitty/searchbar.py:38
+msgid "Case Sensitive"
+msgstr "Разликуј величину слова"
+
+#: velocitty/searchbar.py:39
+msgid "Whole Word"
+msgstr "Цела реч"
+
+#: velocitty/searchbar.py:40
+msgid "Wrap Around"
+msgstr "Преламај около"
+
+#: velocitty/searchbar.py:41
+msgid "Regular Expression"
+msgstr "Регуларан израз"
+
+#: velocitty/searchbar.py:43
+msgid "Search Options"
+msgstr "Опције претраге"
+
+#: velocitty/searchbar.py:48
+msgid "Close"
+msgstr "Затвори"
+
+#: velocitty/shortcuts.py:13
+msgid "General"
+msgstr "Опште"
+
+#: velocitty/shortcuts.py:16
+msgid "Close Tab"
+msgstr "Затвори картицу"
+
+#: velocitty/shortcuts.py:17
+msgid "Customize Tab"
+msgstr "Прилагоди картицу"
+
+#: velocitty/shortcuts.py:18
+msgid "View Custom Tabs"
+msgstr "Прикажи произвољне картице"
+
+#: velocitty/shortcuts.py:19
+msgid "View All Tabs"
+msgstr "Прикажи све картице"
+
+#: velocitty/shortcuts.py:20
+msgid "Main Menu"
+msgstr "Главни изборник"
+
+#: velocitty/shortcuts.py:21
+msgid "Full Screen"
+msgstr "Преко целог екрана"
+
+#: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
+msgid "Keyboard Shortcuts"
+msgstr "Пречице тастатуре"
+
+#: velocitty/shortcuts.py:24
+msgid "Quit"
+msgstr "Изађи"
+
+#: velocitty/shortcuts.py:27 velocitty/tab.py:498
+msgid "Copy"
+msgstr "Умножи"
+
+#: velocitty/shortcuts.py:28 velocitty/tab.py:500
+msgid "Paste"
+msgstr "Убаци"
+
+#: velocitty/shortcuts.py:30
+msgid "Find"
+msgstr "Пронађи"
+
+#: velocitty/shortcuts.py:31
+msgid "Context Menu"
+msgstr "Приручни изборник"
+
+#: velocitty/shortcuts.py:32 velocitty/window.py:432
+msgid "Zoom In"
+msgstr "Увећај"
+
+#: velocitty/shortcuts.py:33 velocitty/window.py:430
+msgid "Zoom Out"
+msgstr "Умањи"
+
+#: velocitty/shortcuts.py:34 velocitty/window.py:434
+msgid "Reset Zoom"
+msgstr "Врати увећање"
+
+#: velocitty/shortcuts.py:37
+msgid "Previous Tab"
+msgstr "Претходна картица"
+
+#: velocitty/shortcuts.py:38
+msgid "Next Tab"
+msgstr "Следећа картица"
+
+#: velocitty/shortcuts.py:39
+msgid "Last Active Tab"
+msgstr "Последња радна картица"
+
+#: velocitty/shortcuts.py:40
+msgid "Move Tab Left"
+msgstr "Помери картицу улево"
+
+#: velocitty/shortcuts.py:41
+msgid "Move Tab Right"
+msgstr "Помери картицу удесно"
+
+#: velocitty/shortcuts.py:42
+msgid "Switch to Tab 1"
+msgstr "Пређи на картицу 1"
+
+#: velocitty/shortcuts.py:43
+msgid "Switch to Tab 2"
+msgstr "Пређи на картицу 2"
+
+#: velocitty/shortcuts.py:44
+msgid "Switch to Tab 3"
+msgstr "Пређи на картицу 3"
+
+#: velocitty/shortcuts.py:45
+msgid "Switch to Tab 4"
+msgstr "Пређи на картицу 5"
+
+#: velocitty/shortcuts.py:46
+msgid "Switch to Tab 5"
+msgstr "Пређи на картицу 5"
+
+#: velocitty/shortcuts.py:47
+msgid "Switch to Tab 6"
+msgstr "Пређи на картицу 6"
+
+#: velocitty/shortcuts.py:48
+msgid "Switch to Tab 7"
+msgstr "Пређи на картицу 7"
+
+#: velocitty/shortcuts.py:49
+msgid "Switch to Tab 8"
+msgstr "Пређи на картицу 8"
+
+#: velocitty/shortcuts.py:50
+msgid "Switch to Tab 9"
+msgstr "Пређи на картицу 9"
+
+#: velocitty/shortcuts.py:51
+msgid "Switch to Tab 10"
+msgstr "Пређи на картицу 10"
+
+#: velocitty/tab.py:491
+msgid "Open Link"
+msgstr "Отвори везу"
+
+#: velocitty/tab.py:499
+msgid "Copy Last Output"
+msgstr "Умножи последњи излаз"
+
+#: velocitty/tab.py:504
+msgid "Find…"
+msgstr "Нађи…"
+
+#: velocitty/window.py:79
+msgid "Leave Full Screen"
+msgstr "Напусти цео екран"
+
+#: velocitty/window.py:100
+msgid "About"
+msgstr "О програму"
+
+#: velocitty/window.py:244
+msgid "Close Tab?"
+msgstr "Да затворим картицу?"
+
+#: velocitty/window.py:258
+msgid "Some processes are still running."
+msgstr "Неки процеси су и даље покренути."
+
+#: velocitty/window.py:259
+msgid "_Cancel"
+msgstr "_Откажи"
+
+#: velocitty/window.py:260
+msgid "_Close"
+msgstr "_Затвори"
+
+#: velocitty/window.py:404
+msgid "Follow System Style"
+msgstr "Прати стил система"
+
+#: velocitty/window.py:405
+msgid "Light Style"
+msgstr "Светли стил"
+
+#: velocitty/window.py:406
+msgid "Dark Style"
+msgstr "Тамни стил"
+
+#: velocitty/window.py:610
+msgid "Close Window?"
+msgstr "Да затворим прозор?"

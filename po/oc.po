@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-05 15:38+0000\n"
-"PO-Revision-Date: 2026-11-05 17:34+0000\n"
+"PO-Revision-Date: 2026-11-26 09:08+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: oc\n"
 
 #: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
@@ -185,7 +185,7 @@ msgstr "Metre en evidéncia las comandas en cors d’execucion"
 #: velocitty/preferences.py:132
 msgid "Color the tab and the headerbar while a command is running"
 msgstr ""
-"Colorar l’onglet e la barra de títol pendent qu’una comanda s’executa"
+"Colorar l’onglet e la barra d’entèsta pendent qu’una comanda s’executa"
 
 #: velocitty/preferences.py:133
 msgid "Highlight Remote and Admin Sessions"
@@ -204,7 +204,7 @@ msgstr "Campana visuala"
 #: velocitty/preferences.py:136
 msgid "Flash the headerbar when a program rings the bell"
 msgstr ""
-"Far clucatejar la barra de títol quand un programa fa sonar la campana"
+"Far clucatejar la barra d’entèsta quand un programa fa sonar la campana"
 
 #: velocitty/preferences.py:140 velocitty/preferences.py:141
 msgid "Scrolling"
@@ -212,11 +212,11 @@ msgstr "Defilament"
 
 #: velocitty/preferences.py:142
 msgid "Scrollbars"
-msgstr "Barras de desfilament"
+msgstr "Barras de defilament"
 
 #: velocitty/preferences.py:143
 msgid "Use System Scrollbars"
-msgstr "Barras de defilament sistèma"
+msgstr "Utilizar las barras de defilament del sistèma"
 
 #: velocitty/preferences.py:143
 msgid "Always Visible"
@@ -293,7 +293,7 @@ msgstr "Activat"
 
 #: velocitty/preferences.py:170
 msgid "Disabled"
-msgstr "Desactivada"
+msgstr "Desactivat"
 
 #: velocitty/preferences.py:174
 msgid "Only in new tabs"
@@ -353,7 +353,7 @@ msgstr "General"
 
 #: velocitty/shortcuts.py:16
 msgid "Close Tab"
-msgstr "Tampar onglet"
+msgstr "Tampar l’onglet"
 
 #: velocitty/shortcuts.py:17
 msgid "Customize Tab"
@@ -477,7 +477,7 @@ msgstr "Dobrir lo ligam"
 
 #: velocitty/tab.py:499
 msgid "Copy Last Output"
-msgstr "Copiar darrièra sortida"
+msgstr "Copiar la darrièra sortida"
 
 #: velocitty/tab.py:504
 msgid "Find…"
@@ -509,7 +509,7 @@ msgstr "_Tampar"
 
 #: velocitty/window.py:404
 msgid "Follow System Style"
-msgstr "Seguir lo tèma del sistèma"
+msgstr "Seguir l’estil del sistèma"
 
 #: velocitty/window.py:405
 msgid "Light Style"
@@ -521,4 +521,4 @@ msgstr "Estil escur"
 
 #: velocitty/window.py:610
 msgid "Close Window?"
-msgstr "Tampar la fenèstra ?"
+msgstr "Tampar la fenèstra ?"

@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-05 15:38+0000\n"
-"PO-Revision-Date: 2026-11-05 22:30+0000\n"
-"Last-Translator: Isidro Pisa <isidro@pisa.red>\n"
+"PO-Revision-Date: 2026-12-02 00:55+0000\n"
+"Last-Translator: Marcos Sánchez <Unknown>\n"
 "Language-Team: Spanish <es@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
 #: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
@@ -39,12 +39,12 @@ msgstr "terminal;command;prompt;shell;console;ssh;comando;consola;"
 #: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
 #: velocitty/tab.py:495 velocitty/window.py:95
 msgid "New Window"
-msgstr "Ventana nueva"
+msgstr "Nueva ventana"
 
 #: data/org.x.velocitty.desktop.in:22 velocitty/shortcuts.py:14
 #: velocitty/tab.py:494 velocitty/window.py:70 velocitty/window.py:94
 msgid "New Tab"
-msgstr "Pestaña nueva"
+msgstr "Nueva pestaña"
 
 #: velocitty/customize.py:24
 msgid "Name"

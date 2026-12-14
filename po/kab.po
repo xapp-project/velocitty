@@ -1,0 +1,519 @@
+# Kabyle translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-11-05 15:38+0000\n"
+"PO-Revision-Date: 2026-12-14 11:22+0000\n"
+"Last-Translator: madghis <Unknown>\n"
+"Language-Team: Kabyle <kab@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+
+#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
+#: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
+#: velocitty/tab.py:391 velocitty/window.py:49 velocitty/window.py:68
+#: velocitty/window.py:128 velocitty/window.py:175
+msgid "Terminal"
+msgstr "Ixf"
+
+#: data/org.x.velocitty.desktop.in:3
+msgid "Terminal Emulator"
+msgstr "Amtellal n yixef"
+
+#: data/org.x.velocitty.desktop.in:4
+msgid "Use the command line"
+msgstr "Seqdec izirig n tladna"
+
+#: data/org.x.velocitty.desktop.in:10
+msgid "terminal;command;prompt;shell;console;ssh;"
+msgstr "Ixf;taladna;aneftaɣ;shell;tadiwent;ssh;"
+
+#: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
+#: velocitty/tab.py:495 velocitty/window.py:95
+msgid "New Window"
+msgstr "Asfaylu amaynut"
+
+#: data/org.x.velocitty.desktop.in:22 velocitty/shortcuts.py:14
+#: velocitty/tab.py:494 velocitty/window.py:70 velocitty/window.py:94
+msgid "New Tab"
+msgstr "Iccer amaynut"
+
+#: velocitty/customize.py:24
+msgid "Name"
+msgstr "Isem"
+
+#: velocitty/customize.py:29
+msgid "Command to run"
+msgstr "Taladna ara yettwaselkmen"
+
+#: velocitty/customize.py:36
+msgid "No Color"
+msgstr "War ini"
+
+#: velocitty/customize.py:49 velocitty/custom_tabs_page.py:87
+msgid "Startup Tab"
+msgstr "Iccer n usekker"
+
+#: velocitty/customize.py:50 velocitty/custom_tabs_page.py:85
+msgid "Opens when the terminal launches"
+msgstr "Ad yeldi mi ara yekker yixef"
+
+#: velocitty/custom_tabs_page.py:19 velocitty/window.py:73
+msgid "Custom Tabs"
+msgstr "Iccaren yettusagnen"
+
+#: velocitty/custom_tabs_page.py:30
+msgid "Open"
+msgstr "Ldi"
+
+#: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
+#: velocitty/shortcuts.py:29 velocitty/tab.py:503
+msgid "Select All"
+msgstr "Fren-iten akk"
+
+#: velocitty/custom_tabs_page.py:78
+msgid "Already open"
+msgstr "Yeldi yakan"
+
+#: velocitty/custom_tabs_page.py:90
+msgid "Remove"
+msgstr "kkes"
+
+#: velocitty/custom_tabs_page.py:131
+msgid "Select None"
+msgstr "Ur fren acemma"
+
+#: velocitty/preferences.py:75 velocitty/preferences.py:85
+#: velocitty/shortcuts.py:22 velocitty/window.py:98
+msgid "Preferences"
+msgstr "Ismenyifen"
+
+#: velocitty/preferences.py:101
+msgid "Appearance"
+msgstr "Timeẓri"
+
+#: velocitty/preferences.py:103
+msgid "Palette"
+msgstr "Agalis n yiniten"
+
+#: velocitty/preferences.py:107
+msgid "Text"
+msgstr "Aḍris"
+
+#: velocitty/preferences.py:109
+msgid "Line Spacing"
+msgstr "Tallunt gar yizirigen"
+
+#: velocitty/preferences.py:110
+msgid "Column Spacing"
+msgstr "Tallunt gar tgejda"
+
+#: velocitty/preferences.py:111
+msgid "Bright Colors for Bold"
+msgstr "Initen iflaliyen"
+
+#: velocitty/preferences.py:116
+msgid "Windows and Tabs"
+msgstr "Isfuyla d yiccaren"
+
+#: velocitty/preferences.py:117
+msgid "Windows"
+msgstr "Isfuyla"
+
+#: velocitty/preferences.py:118
+msgid "Columns"
+msgstr "Tigejda"
+
+#: velocitty/preferences.py:119
+msgid "Rows"
+msgstr "Izirigen"
+
+#: velocitty/preferences.py:120
+msgid "New Terminal Opens"
+msgstr "Ixef amaynut ad yeldi"
+
+#: velocitty/preferences.py:121
+msgid "In a Tab"
+msgstr "Deg yiccer"
+
+#: velocitty/preferences.py:121
+msgid "In a Window"
+msgstr "Deg usfaylu"
+
+#: velocitty/preferences.py:122 velocitty/preferences.py:128
+#: velocitty/preferences.py:171
+msgid "Shorten Paths"
+msgstr "Sewzel iberdan"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Don't Shorten"
+msgstr "Ur sewzal ara"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Last Folder"
+msgstr "Akaram aneggaru"
+
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
+msgid "Last Two Folders"
+msgstr "Sin n yikaramen ineggura"
+
+#: velocitty/preferences.py:124 velocitty/preferences.py:130
+#: velocitty/preferences.py:173
+msgid "Last Three Folders"
+msgstr "Kraḍ n yikaramen ineggura"
+
+#: velocitty/preferences.py:127 velocitty/shortcuts.py:36
+msgid "Tabs"
+msgstr "Iccaren"
+
+#: velocitty/preferences.py:131
+msgid "Highlight Running Commands"
+msgstr "Sebrureq tiludna iteddun"
+
+#: velocitty/preferences.py:132
+msgid "Color the tab and the headerbar while a command is running"
+msgstr "Sini iccer d ufeggag n tsenṭit skud tetteddu tladna"
+
+#: velocitty/preferences.py:133
+msgid "Highlight Remote and Admin Sessions"
+msgstr "Sebrureq tiɣimiyin tinmeggagin d tdeblanin"
+
+#: velocitty/preferences.py:134
+msgid "Color the tab and the headerbar for remote and admin sessions"
+msgstr "Sini iccer d ufeggag n tsenṭit i tɣimiyin tinmeggagin d tdeblanin"
+
+#: velocitty/preferences.py:135
+msgid "Visual Bell"
+msgstr ""
+
+#: velocitty/preferences.py:136
+msgid "Flash the headerbar when a program rings the bell"
+msgstr ""
+
+#: velocitty/preferences.py:140 velocitty/preferences.py:141
+msgid "Scrolling"
+msgstr "Adrudem"
+
+#: velocitty/preferences.py:142
+msgid "Scrollbars"
+msgstr "Ifeggagen n udrurem"
+
+#: velocitty/preferences.py:143
+msgid "Use System Scrollbars"
+msgstr "Seqdec ifeggagen n udrurem n unagraw"
+
+#: velocitty/preferences.py:143
+msgid "Always Visible"
+msgstr "Yettbanen yal tikkelt"
+
+#: velocitty/preferences.py:143
+msgid "Hidden"
+msgstr "Yeffren"
+
+#: velocitty/preferences.py:144
+msgid "Scroll to the bottom when you press a key"
+msgstr "Drurem ɣer wadda mi ara tessdeḍ ɣef tqeffalt"
+
+#: velocitty/preferences.py:145
+msgid "Scroll to the bottom when new output is printed"
+msgstr "Drurem ɣer wadda mi ara d-tettwabeggeḍ tuffɣa tamaynut"
+
+#: velocitty/preferences.py:146
+msgid "Limit the number of printed lines"
+msgstr "Err talast i umḍan n yizirigen yettwabegḍen"
+
+#: velocitty/preferences.py:148
+msgid "Lines"
+msgstr "Izrigen"
+
+#: velocitty/preferences.py:153 velocitty/preferences.py:154
+#: velocitty/preferences.py:159
+msgid "Shell"
+msgstr "Shell"
+
+#: velocitty/preferences.py:155
+msgid "System Default"
+msgstr "Aɣewwar amezwer n unagraw"
+
+#: velocitty/preferences.py:161
+msgid "Startup Command"
+msgstr "Taladna n usekker"
+
+#: velocitty/preferences.py:162
+msgid "Command to run at start"
+msgstr "Taladna ara yettwaselkmen deg usekker"
+
+#: velocitty/preferences.py:166
+msgid "Prompt"
+msgstr "Aneftaɣ n tladna"
+
+#: velocitty/preferences.py:167
+msgid "Cursor Shape"
+msgstr "Talɣa n teḥnaccaṭ"
+
+#: velocitty/preferences.py:168
+msgid "Block"
+msgstr "Iḥder"
+
+#: velocitty/preferences.py:168
+msgid "I-Beam"
+msgstr "Tafeggagt tubdidt"
+
+#: velocitty/preferences.py:168
+msgid "Underline"
+msgstr "Aderrer"
+
+#: velocitty/preferences.py:169
+msgid "Cursor Blinking"
+msgstr "Aɣemmeẓ n teḥnaccaṭ"
+
+#: velocitty/preferences.py:170
+msgid "Follow System"
+msgstr "Ḍfer anagraw"
+
+#: velocitty/preferences.py:170
+msgid "Enabled"
+msgstr "D urmid"
+
+#: velocitty/preferences.py:170
+msgid "Disabled"
+msgstr "Yettwasens"
+
+#: velocitty/preferences.py:174
+msgid "Only in new tabs"
+msgstr "Deg yiccaren imaynuten kan"
+
+#: velocitty/preferences.py:182
+msgid "Use System _Font"
+msgstr "Seqdec _tasefsit n unagraw"
+
+#: velocitty/preferences.py:195
+msgid "Font"
+msgstr "Tasefsit"
+
+#: velocitty/preferences.py:202
+msgid "Select Font"
+msgstr "Fren tasefsit"
+
+#: velocitty/searchbar.py:26
+msgid "Search"
+msgstr "Anadi"
+
+#: velocitty/searchbar.py:27
+msgid "Previous Match"
+msgstr "Amṣada uzwir"
+
+#: velocitty/searchbar.py:28
+msgid "Next Match"
+msgstr "Amṣada uḍfir"
+
+#: velocitty/searchbar.py:38
+msgid "Case Sensitive"
+msgstr "Yettḥulfu i tejrut n usekkil"
+
+#: velocitty/searchbar.py:39
+msgid "Whole Word"
+msgstr "Awal ummid"
+
+#: velocitty/searchbar.py:40
+msgid "Wrap Around"
+msgstr "Anadi imezzi"
+
+#: velocitty/searchbar.py:41
+msgid "Regular Expression"
+msgstr "Tanfalit talugant (regex)"
+
+#: velocitty/searchbar.py:43
+msgid "Search Options"
+msgstr "Tixtiṛiyin n unadi"
+
+#: velocitty/searchbar.py:48
+msgid "Close"
+msgstr "Mdel"
+
+#: velocitty/shortcuts.py:13
+msgid "General"
+msgstr "Amatu"
+
+#: velocitty/shortcuts.py:16
+msgid "Close Tab"
+msgstr "Mdel iccer"
+
+#: velocitty/shortcuts.py:17
+msgid "Customize Tab"
+msgstr "Sagen iccer"
+
+#: velocitty/shortcuts.py:18
+msgid "View Custom Tabs"
+msgstr "Wali iccaren usagnen"
+
+#: velocitty/shortcuts.py:19
+msgid "View All Tabs"
+msgstr "Wali akk iccaren"
+
+#: velocitty/shortcuts.py:20
+msgid "Main Menu"
+msgstr "Umuɣ agejdan"
+
+#: velocitty/shortcuts.py:21
+msgid "Full Screen"
+msgstr "Agdil aččuṛan"
+
+#: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
+msgid "Keyboard Shortcuts"
+msgstr "Inegzumen n unasiw"
+
+#: velocitty/shortcuts.py:24
+msgid "Quit"
+msgstr "Ffeɣ"
+
+#: velocitty/shortcuts.py:27 velocitty/tab.py:498
+msgid "Copy"
+msgstr "Nɣel"
+
+#: velocitty/shortcuts.py:28 velocitty/tab.py:500
+msgid "Paste"
+msgstr "Senṭeḍ"
+
+#: velocitty/shortcuts.py:30
+msgid "Find"
+msgstr "Af-d"
+
+#: velocitty/shortcuts.py:31
+msgid "Context Menu"
+msgstr ""
+
+#: velocitty/shortcuts.py:32 velocitty/window.py:432
+msgid "Zoom In"
+msgstr ""
+
+#: velocitty/shortcuts.py:33 velocitty/window.py:430
+msgid "Zoom Out"
+msgstr ""
+
+#: velocitty/shortcuts.py:34 velocitty/window.py:434
+msgid "Reset Zoom"
+msgstr ""
+
+#: velocitty/shortcuts.py:37
+msgid "Previous Tab"
+msgstr ""
+
+#: velocitty/shortcuts.py:38
+msgid "Next Tab"
+msgstr ""
+
+#: velocitty/shortcuts.py:39
+msgid "Last Active Tab"
+msgstr ""
+
+#: velocitty/shortcuts.py:40
+msgid "Move Tab Left"
+msgstr ""
+
+#: velocitty/shortcuts.py:41
+msgid "Move Tab Right"
+msgstr ""
+
+#: velocitty/shortcuts.py:42
+msgid "Switch to Tab 1"
+msgstr ""
+
+#: velocitty/shortcuts.py:43
+msgid "Switch to Tab 2"
+msgstr ""
+
+#: velocitty/shortcuts.py:44
+msgid "Switch to Tab 3"
+msgstr ""
+
+#: velocitty/shortcuts.py:45
+msgid "Switch to Tab 4"
+msgstr ""
+
+#: velocitty/shortcuts.py:46
+msgid "Switch to Tab 5"
+msgstr ""
+
+#: velocitty/shortcuts.py:47
+msgid "Switch to Tab 6"
+msgstr ""
+
+#: velocitty/shortcuts.py:48
+msgid "Switch to Tab 7"
+msgstr ""
+
+#: velocitty/shortcuts.py:49
+msgid "Switch to Tab 8"
+msgstr ""
+
+#: velocitty/shortcuts.py:50
+msgid "Switch to Tab 9"
+msgstr ""
+
+#: velocitty/shortcuts.py:51
+msgid "Switch to Tab 10"
+msgstr ""
+
+#: velocitty/tab.py:491
+msgid "Open Link"
+msgstr ""
+
+#: velocitty/tab.py:499
+msgid "Copy Last Output"
+msgstr ""
+
+#: velocitty/tab.py:504
+msgid "Find…"
+msgstr ""
+
+#: velocitty/window.py:79
+msgid "Leave Full Screen"
+msgstr ""
+
+#: velocitty/window.py:100
+msgid "About"
+msgstr ""
+
+#: velocitty/window.py:244
+msgid "Close Tab?"
+msgstr ""
+
+#: velocitty/window.py:258
+msgid "Some processes are still running."
+msgstr ""
+
+#: velocitty/window.py:259
+msgid "_Cancel"
+msgstr ""
+
+#: velocitty/window.py:260
+msgid "_Close"
+msgstr ""
+
+#: velocitty/window.py:404
+msgid "Follow System Style"
+msgstr ""
+
+#: velocitty/window.py:405
+msgid "Light Style"
+msgstr ""
+
+#: velocitty/window.py:406
+msgid "Dark Style"
+msgstr ""
+
+#: velocitty/window.py:610
+msgid "Close Window?"
+msgstr ""

@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-05 15:38+0000\n"
-"PO-Revision-Date: 2026-10-20 06:45+0000\n"
+"PO-Revision-Date: 2026-12-05 11:06+0000\n"
 "Last-Translator: Marek Hladík <mhladik@seznam.cz>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
 #: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
@@ -130,23 +130,23 @@ msgstr "Okna"
 
 #: velocitty/preferences.py:118
 msgid "Columns"
-msgstr "Sloupců"
+msgstr "Počet znaků na řádek"
 
 #: velocitty/preferences.py:119
 msgid "Rows"
-msgstr "Řádků"
+msgstr "Počet řádků"
 
 #: velocitty/preferences.py:120
 msgid "New Terminal Opens"
-msgstr ""
+msgstr "Nový terminál otevřít"
 
 #: velocitty/preferences.py:121
 msgid "In a Tab"
-msgstr ""
+msgstr "Jako karta"
 
 #: velocitty/preferences.py:121
 msgid "In a Window"
-msgstr ""
+msgstr "Jako okno"
 
 #: velocitty/preferences.py:122 velocitty/preferences.py:128
 #: velocitty/preferences.py:171
@@ -187,11 +187,11 @@ msgstr "Vybarvit kartu a záhlaví po dobu běhu příkazu"
 
 #: velocitty/preferences.py:133
 msgid "Highlight Remote and Admin Sessions"
-msgstr ""
+msgstr "Zvýraznit vzdálené a administátorské relace"
 
 #: velocitty/preferences.py:134
 msgid "Color the tab and the headerbar for remote and admin sessions"
-msgstr ""
+msgstr "Obarví kartu a záhlaví pro vzdálené a administrátorské relace"
 
 #: velocitty/preferences.py:135
 msgid "Visual Bell"
@@ -203,7 +203,7 @@ msgstr "Rozblikat záhlaví okna, když aplikace vydá zvukový signál"
 
 #: velocitty/preferences.py:140 velocitty/preferences.py:141
 msgid "Scrolling"
-msgstr "Posouvání"
+msgstr "Rolování"
 
 #: velocitty/preferences.py:142
 msgid "Scrollbars"
@@ -340,180 +340,180 @@ msgstr "Možnosti hledání"
 
 #: velocitty/searchbar.py:48
 msgid "Close"
-msgstr ""
+msgstr "Zavřít"
 
 #: velocitty/shortcuts.py:13
 msgid "General"
-msgstr ""
+msgstr "Obecné"
 
 #: velocitty/shortcuts.py:16
 msgid "Close Tab"
-msgstr ""
+msgstr "Zavřít kartu"
 
 #: velocitty/shortcuts.py:17
 msgid "Customize Tab"
-msgstr ""
+msgstr "Přizpůsobit kartu"
 
 #: velocitty/shortcuts.py:18
 msgid "View Custom Tabs"
-msgstr ""
+msgstr "Zobrazit vlastní karty"
 
 #: velocitty/shortcuts.py:19
 msgid "View All Tabs"
-msgstr ""
+msgstr "Zobrazit všechny karty"
 
 #: velocitty/shortcuts.py:20
 msgid "Main Menu"
-msgstr ""
+msgstr "Hlavní nabídka"
 
 #: velocitty/shortcuts.py:21
 msgid "Full Screen"
-msgstr ""
+msgstr "Celá obrazovka"
 
 #: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Klávesové zkratky"
 
 #: velocitty/shortcuts.py:24
 msgid "Quit"
-msgstr ""
+msgstr "Ukončit"
 
 #: velocitty/shortcuts.py:27 velocitty/tab.py:498
 msgid "Copy"
-msgstr ""
+msgstr "Kopírovat"
 
 #: velocitty/shortcuts.py:28 velocitty/tab.py:500
 msgid "Paste"
-msgstr ""
+msgstr "Vložit"
 
 #: velocitty/shortcuts.py:30
 msgid "Find"
-msgstr ""
+msgstr "Vyhledat"
 
 #: velocitty/shortcuts.py:31
 msgid "Context Menu"
-msgstr ""
+msgstr "Kontextová nabídka"
 
 #: velocitty/shortcuts.py:32 velocitty/window.py:432
 msgid "Zoom In"
-msgstr ""
+msgstr "Přiblížit"
 
 #: velocitty/shortcuts.py:33 velocitty/window.py:430
 msgid "Zoom Out"
-msgstr ""
+msgstr "Změnšit"
 
 #: velocitty/shortcuts.py:34 velocitty/window.py:434
 msgid "Reset Zoom"
-msgstr ""
+msgstr "Výchozí zobrazeni"
 
 #: velocitty/shortcuts.py:37
 msgid "Previous Tab"
-msgstr ""
+msgstr "Předchozí karta"
 
 #: velocitty/shortcuts.py:38
 msgid "Next Tab"
-msgstr ""
+msgstr "Následující karta"
 
 #: velocitty/shortcuts.py:39
 msgid "Last Active Tab"
-msgstr ""
+msgstr "Naposledy aktivní karta"
 
 #: velocitty/shortcuts.py:40
 msgid "Move Tab Left"
-msgstr ""
+msgstr "Přesunout kartu vlevo"
 
 #: velocitty/shortcuts.py:41
 msgid "Move Tab Right"
-msgstr ""
+msgstr "Přesunout kartu vpravo"
 
 #: velocitty/shortcuts.py:42
 msgid "Switch to Tab 1"
-msgstr ""
+msgstr "Přepnout na 1. kartu"
 
 #: velocitty/shortcuts.py:43
 msgid "Switch to Tab 2"
-msgstr ""
+msgstr "Přepnout na 2. kartu"
 
 #: velocitty/shortcuts.py:44
 msgid "Switch to Tab 3"
-msgstr ""
+msgstr "Přepnout na 3. kartu"
 
 #: velocitty/shortcuts.py:45
 msgid "Switch to Tab 4"
-msgstr ""
+msgstr "Přepnout na 4. kartu"
 
 #: velocitty/shortcuts.py:46
 msgid "Switch to Tab 5"
-msgstr ""
+msgstr "Přepnout na 5. kartu"
 
 #: velocitty/shortcuts.py:47
 msgid "Switch to Tab 6"
-msgstr ""
+msgstr "Přepnout na 6. kartu"
 
 #: velocitty/shortcuts.py:48
 msgid "Switch to Tab 7"
-msgstr ""
+msgstr "Přepnout na 7. kartu"
 
 #: velocitty/shortcuts.py:49
 msgid "Switch to Tab 8"
-msgstr ""
+msgstr "Přepnout na 8. kartu"
 
 #: velocitty/shortcuts.py:50
 msgid "Switch to Tab 9"
-msgstr ""
+msgstr "Přepnout na 9. kartu"
 
 #: velocitty/shortcuts.py:51
 msgid "Switch to Tab 10"
-msgstr ""
+msgstr "Přepnout na 10. kartu"
 
 #: velocitty/tab.py:491
 msgid "Open Link"
-msgstr ""
+msgstr "Otevřít odkaz"
 
 #: velocitty/tab.py:499
 msgid "Copy Last Output"
-msgstr ""
+msgstr "Zkopírovat poslední výstup"
 
 #: velocitty/tab.py:504
 msgid "Find…"
-msgstr ""
+msgstr "Hledat…"
 
 #: velocitty/window.py:79
 msgid "Leave Full Screen"
-msgstr ""
+msgstr "Ukončit režim celé obrazovky"
 
 #: velocitty/window.py:100
 msgid "About"
-msgstr ""
+msgstr "O aplikaci"
 
 #: velocitty/window.py:244
 msgid "Close Tab?"
-msgstr ""
+msgstr "Zavřít kartu?"
 
 #: velocitty/window.py:258
 msgid "Some processes are still running."
-msgstr ""
+msgstr "Některé procesy stále běží."
 
 #: velocitty/window.py:259
 msgid "_Cancel"
-msgstr ""
+msgstr "_Storno"
 
 #: velocitty/window.py:260
 msgid "_Close"
-msgstr ""
+msgstr "_Zavřít"
 
 #: velocitty/window.py:404
 msgid "Follow System Style"
-msgstr ""
+msgstr "Řídit se stylem systému"
 
 #: velocitty/window.py:405
 msgid "Light Style"
-msgstr ""
+msgstr "Světlý styl"
 
 #: velocitty/window.py:406
 msgid "Dark Style"
-msgstr ""
+msgstr "Tmavý styl"
 
 #: velocitty/window.py:610
 msgid "Close Window?"
-msgstr ""
+msgstr "Zavřít okno?"
