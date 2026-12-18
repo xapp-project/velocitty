@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-05 15:38+0000\n"
+"POT-Creation-Date: 2026-12-18 18:23-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,10 +17,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
-#: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
-#: velocitty/tab.py:391 velocitty/window.py:49 velocitty/window.py:68
-#: velocitty/window.py:128 velocitty/window.py:175
+#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:283
+#: velocitty/keybindings.py:16 velocitty/tab.py:61 velocitty/tab.py:64
+#: velocitty/tab.py:401 velocitty/window.py:52 velocitty/window.py:66
+#: velocitty/window.py:127 velocitty/window.py:194
 msgid "Terminal"
 msgstr ""
 
@@ -36,13 +36,13 @@ msgstr ""
 msgid "terminal;command;prompt;shell;console;ssh;"
 msgstr ""
 
-#: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
-#: velocitty/tab.py:495 velocitty/window.py:95
+#: data/org.x.velocitty.desktop.in:18 velocitty/keybindings.py:21
+#: velocitty/tab.py:496 velocitty/window.py:93
 msgid "New Window"
 msgstr ""
 
-#: data/org.x.velocitty.desktop.in:22 velocitty/shortcuts.py:14
-#: velocitty/tab.py:494 velocitty/window.py:70 velocitty/window.py:94
+#: data/org.x.velocitty.desktop.in:22 velocitty/keybindings.py:20
+#: velocitty/tab.py:495 velocitty/window.py:68 velocitty/window.py:92
 msgid "New Tab"
 msgstr ""
 
@@ -66,7 +66,7 @@ msgstr ""
 msgid "Opens when the terminal launches"
 msgstr ""
 
-#: velocitty/custom_tabs_page.py:19 velocitty/window.py:73
+#: velocitty/custom_tabs_page.py:19 velocitty/window.py:71
 msgid "Custom Tabs"
 msgstr ""
 
@@ -75,7 +75,7 @@ msgid "Open"
 msgstr ""
 
 #: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
-#: velocitty/shortcuts.py:29 velocitty/tab.py:503
+#: velocitty/keybindings.py:34 velocitty/tab.py:504
 msgid "Select All"
 msgstr ""
 
@@ -83,7 +83,7 @@ msgstr ""
 msgid "Already open"
 msgstr ""
 
-#: velocitty/custom_tabs_page.py:90
+#: velocitty/custom_tabs_page.py:90 velocitty/keybindings_page.py:251
 msgid "Remove"
 msgstr ""
 
@@ -91,218 +91,455 @@ msgstr ""
 msgid "Select None"
 msgstr ""
 
-#: velocitty/preferences.py:75 velocitty/preferences.py:85
-#: velocitty/shortcuts.py:22 velocitty/window.py:98
-msgid "Preferences"
+#: velocitty/keybindings_page.py:16
+msgid "Go to Tab…"
 msgstr ""
 
-#: velocitty/preferences.py:101
-msgid "Appearance"
+#: velocitty/keybindings_page.py:16
+msgid "Send Text…"
 msgstr ""
 
-#: velocitty/preferences.py:103
-msgid "Palette"
+#: velocitty/keybindings_page.py:45
+msgid "Edit Shortcut"
 msgstr ""
 
-#: velocitty/preferences.py:107
+#: velocitty/keybindings_page.py:45
+msgid "Add Shortcut"
+msgstr ""
+
+#: velocitty/keybindings_page.py:54 velocitty/keybindings_page.py:289
+msgid "Cancel"
+msgstr ""
+
+#: velocitty/keybindings_page.py:57
+msgid "Add"
+msgstr ""
+
+#: velocitty/keybindings_page.py:57
+msgid "Save"
+msgstr ""
+
+#: velocitty/keybindings_page.py:71
+msgid "In text, \\e is the Escape key, \\n is Enter and \\t is Tab."
+msgstr ""
+
+#: velocitty/keybindings_page.py:72
+msgid "Shortcut"
+msgstr ""
+
+#: velocitty/keybindings_page.py:73
+msgid "Not set"
+msgstr ""
+
+#: velocitty/keybindings_page.py:81
+msgid "Action"
+msgstr ""
+
+#: velocitty/keybindings_page.py:86
+msgid "Tab Number"
+msgstr ""
+
+#: velocitty/keybindings_page.py:89 velocitty/preferences.py:108
 msgid "Text"
 msgstr ""
 
-#: velocitty/preferences.py:109
-msgid "Line Spacing"
+#: velocitty/keybindings_page.py:121
+msgid "Click the button again to cancel"
+msgstr ""
+
+#: velocitty/keybindings_page.py:140
+msgid "A key that types needs Ctrl, Alt or Super"
+msgstr ""
+
+#: velocitty/keybindings_page.py:171
+msgid "Press the keys…"
+msgstr ""
+
+#: velocitty/keybindings_page.py:171
+msgid "Record"
+msgstr ""
+
+#: velocitty/keybindings_page.py:176
+#, python-format
+msgid ""
+"This shortcut is already used for “%s”. Saving it here replaces that one."
+msgstr ""
+
+#: velocitty/keybindings_page.py:196
+msgid "Add Shortcut…"
+msgstr ""
+
+#: velocitty/keybindings_page.py:198
+msgid "Restore Defaults"
+msgstr ""
+
+#: velocitty/keybindings_page.py:216 velocitty/keybindings.py:29
+#: velocitty/window.py:97
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: velocitty/keybindings_page.py:277
+#, python-format
+msgid "Removed “%s”"
+msgstr ""
+
+#: velocitty/keybindings_page.py:277
+msgid "Undo"
+msgstr ""
+
+#: velocitty/keybindings_page.py:287
+msgid "Restore Default Shortcuts?"
+msgstr ""
+
+#: velocitty/keybindings_page.py:288
+msgid "Your changes to the shortcuts will be lost."
+msgstr ""
+
+#: velocitty/keybindings_page.py:290
+msgid "Restore"
+msgstr ""
+
+#: velocitty/keybindings.py:16
+msgid "General"
+msgstr ""
+
+#: velocitty/keybindings.py:16 velocitty/preferences.py:128
+msgid "Tabs"
+msgstr ""
+
+#: velocitty/keybindings.py:16
+msgid "Send Text"
+msgstr ""
+
+#: velocitty/keybindings.py:22
+msgid "Close Tab"
+msgstr ""
+
+#: velocitty/keybindings.py:23
+msgid "Customize Tab"
+msgstr ""
+
+#: velocitty/keybindings.py:24
+msgid "View Custom Tabs"
+msgstr ""
+
+#: velocitty/keybindings.py:25
+msgid "View All Tabs"
+msgstr ""
+
+#: velocitty/keybindings.py:26
+msgid "Main Menu"
+msgstr ""
+
+#: velocitty/keybindings.py:27
+msgid "Full Screen"
+msgstr ""
+
+#: velocitty/keybindings.py:28 velocitty/preferences.py:76
+#: velocitty/preferences.py:86 velocitty/window.py:96
+msgid "Preferences"
+msgstr ""
+
+#: velocitty/keybindings.py:30
+msgid "Quit"
+msgstr ""
+
+#: velocitty/keybindings.py:31 velocitty/tab.py:499
+msgid "Copy"
+msgstr ""
+
+#: velocitty/keybindings.py:32 velocitty/tab.py:501
+msgid "Paste"
+msgstr ""
+
+#: velocitty/keybindings.py:33 velocitty/tab.py:500
+msgid "Copy Last Output"
+msgstr ""
+
+#: velocitty/keybindings.py:35
+msgid "Find"
+msgstr ""
+
+#: velocitty/keybindings.py:36
+msgid "Context Menu"
+msgstr ""
+
+#: velocitty/keybindings.py:37 velocitty/window.py:496
+msgid "Zoom In"
+msgstr ""
+
+#: velocitty/keybindings.py:38 velocitty/window.py:494
+msgid "Zoom Out"
+msgstr ""
+
+#: velocitty/keybindings.py:39 velocitty/window.py:498
+msgid "Reset Zoom"
+msgstr ""
+
+#: velocitty/keybindings.py:40
+msgid "Scroll Page Up"
+msgstr ""
+
+#: velocitty/keybindings.py:41
+msgid "Scroll Page Down"
+msgstr ""
+
+#: velocitty/keybindings.py:42
+msgid "Scroll to Top"
+msgstr ""
+
+#: velocitty/keybindings.py:43
+msgid "Scroll to Bottom"
+msgstr ""
+
+#: velocitty/keybindings.py:44
+msgid "Previous Tab"
+msgstr ""
+
+#: velocitty/keybindings.py:45
+msgid "Next Tab"
+msgstr ""
+
+#: velocitty/keybindings.py:46
+msgid "Last Active Tab"
+msgstr ""
+
+#: velocitty/keybindings.py:47
+msgid "Move Tab Left"
+msgstr ""
+
+#: velocitty/keybindings.py:48
+msgid "Move Tab Right"
+msgstr ""
+
+#: velocitty/keybindings.py:121
+#, python-format
+msgid "unknown modifier %s"
+msgstr ""
+
+#: velocitty/keybindings.py:127
+#, python-format
+msgid "%s is not a key"
+msgstr ""
+
+#: velocitty/keybindings.py:139
+#, python-format
+msgid "%s needs a tab number, from 1"
+msgstr ""
+
+#: velocitty/keybindings.py:143
+#, python-format
+msgid "unknown action %s"
+msgstr ""
+
+#: velocitty/keybindings.py:157
+#, python-format
+msgid "Switch to Tab %d"
+msgstr ""
+
+#: velocitty/keybindings.py:185
+msgid "expected: key=action"
+msgstr ""
+
+#: velocitty/preferences.py:102
+msgid "Appearance"
+msgstr ""
+
+#: velocitty/preferences.py:104
+msgid "Palette"
 msgstr ""
 
 #: velocitty/preferences.py:110
-msgid "Column Spacing"
+msgid "Line Spacing"
 msgstr ""
 
 #: velocitty/preferences.py:111
+msgid "Column Spacing"
+msgstr ""
+
+#: velocitty/preferences.py:112
 msgid "Bright Colors for Bold"
 msgstr ""
 
-#: velocitty/preferences.py:116
+#: velocitty/preferences.py:117
 msgid "Windows and Tabs"
 msgstr ""
 
-#: velocitty/preferences.py:117
+#: velocitty/preferences.py:118
 msgid "Windows"
 msgstr ""
 
-#: velocitty/preferences.py:118
+#: velocitty/preferences.py:119
 msgid "Columns"
 msgstr ""
 
-#: velocitty/preferences.py:119
+#: velocitty/preferences.py:120
 msgid "Rows"
 msgstr ""
 
-#: velocitty/preferences.py:120
+#: velocitty/preferences.py:121
 msgid "New Terminal Opens"
 msgstr ""
 
-#: velocitty/preferences.py:121
+#: velocitty/preferences.py:122
 msgid "In a Tab"
 msgstr ""
 
-#: velocitty/preferences.py:121
+#: velocitty/preferences.py:122
 msgid "In a Window"
 msgstr ""
 
-#: velocitty/preferences.py:122 velocitty/preferences.py:128
-#: velocitty/preferences.py:171
+#: velocitty/preferences.py:123 velocitty/preferences.py:129
+#: velocitty/preferences.py:172
 msgid "Shorten Paths"
-msgstr ""
-
-#: velocitty/preferences.py:123 velocitty/preferences.py:129
-#: velocitty/preferences.py:172
-msgid "Don't Shorten"
-msgstr ""
-
-#: velocitty/preferences.py:123 velocitty/preferences.py:129
-#: velocitty/preferences.py:172
-msgid "Last Folder"
-msgstr ""
-
-#: velocitty/preferences.py:123 velocitty/preferences.py:129
-#: velocitty/preferences.py:172
-msgid "Last Two Folders"
 msgstr ""
 
 #: velocitty/preferences.py:124 velocitty/preferences.py:130
 #: velocitty/preferences.py:173
+msgid "Don't Shorten"
+msgstr ""
+
+#: velocitty/preferences.py:124 velocitty/preferences.py:130
+#: velocitty/preferences.py:173
+msgid "Last Folder"
+msgstr ""
+
+#: velocitty/preferences.py:124 velocitty/preferences.py:130
+#: velocitty/preferences.py:173
+msgid "Last Two Folders"
+msgstr ""
+
+#: velocitty/preferences.py:125 velocitty/preferences.py:131
+#: velocitty/preferences.py:174
 msgid "Last Three Folders"
 msgstr ""
 
-#: velocitty/preferences.py:127 velocitty/shortcuts.py:36
-msgid "Tabs"
-msgstr ""
-
-#: velocitty/preferences.py:131
+#: velocitty/preferences.py:132
 msgid "Highlight Running Commands"
 msgstr ""
 
-#: velocitty/preferences.py:132
+#: velocitty/preferences.py:133
 msgid "Color the tab and the headerbar while a command is running"
 msgstr ""
 
-#: velocitty/preferences.py:133
+#: velocitty/preferences.py:134
 msgid "Highlight Remote and Admin Sessions"
 msgstr ""
 
-#: velocitty/preferences.py:134
+#: velocitty/preferences.py:135
 msgid "Color the tab and the headerbar for remote and admin sessions"
 msgstr ""
 
-#: velocitty/preferences.py:135
+#: velocitty/preferences.py:136
 msgid "Visual Bell"
 msgstr ""
 
-#: velocitty/preferences.py:136
+#: velocitty/preferences.py:137
 msgid "Flash the headerbar when a program rings the bell"
 msgstr ""
 
-#: velocitty/preferences.py:140 velocitty/preferences.py:141
+#: velocitty/preferences.py:141 velocitty/preferences.py:142
 msgid "Scrolling"
 msgstr ""
 
-#: velocitty/preferences.py:142
+#: velocitty/preferences.py:143
 msgid "Scrollbars"
 msgstr ""
 
-#: velocitty/preferences.py:143
+#: velocitty/preferences.py:144
 msgid "Use System Scrollbars"
 msgstr ""
 
-#: velocitty/preferences.py:143
+#: velocitty/preferences.py:144
 msgid "Always Visible"
 msgstr ""
 
-#: velocitty/preferences.py:143
+#: velocitty/preferences.py:144
 msgid "Hidden"
 msgstr ""
 
-#: velocitty/preferences.py:144
+#: velocitty/preferences.py:145
 msgid "Scroll to the bottom when you press a key"
 msgstr ""
 
-#: velocitty/preferences.py:145
+#: velocitty/preferences.py:146
 msgid "Scroll to the bottom when new output is printed"
 msgstr ""
 
-#: velocitty/preferences.py:146
+#: velocitty/preferences.py:147
 msgid "Limit the number of printed lines"
 msgstr ""
 
-#: velocitty/preferences.py:148
+#: velocitty/preferences.py:149
 msgid "Lines"
 msgstr ""
 
-#: velocitty/preferences.py:153 velocitty/preferences.py:154
-#: velocitty/preferences.py:159
+#: velocitty/preferences.py:154 velocitty/preferences.py:155
+#: velocitty/preferences.py:160
 msgid "Shell"
 msgstr ""
 
-#: velocitty/preferences.py:155
+#: velocitty/preferences.py:156
 msgid "System Default"
 msgstr ""
 
-#: velocitty/preferences.py:161
+#: velocitty/preferences.py:162
 msgid "Startup Command"
 msgstr ""
 
-#: velocitty/preferences.py:162
+#: velocitty/preferences.py:163
 msgid "Command to run at start"
 msgstr ""
 
-#: velocitty/preferences.py:166
+#: velocitty/preferences.py:167
 msgid "Prompt"
 msgstr ""
 
-#: velocitty/preferences.py:167
+#: velocitty/preferences.py:168
 msgid "Cursor Shape"
 msgstr ""
 
-#: velocitty/preferences.py:168
+#: velocitty/preferences.py:169
 msgid "Block"
 msgstr ""
 
-#: velocitty/preferences.py:168
+#: velocitty/preferences.py:169
 msgid "I-Beam"
 msgstr ""
 
-#: velocitty/preferences.py:168
+#: velocitty/preferences.py:169
 msgid "Underline"
 msgstr ""
 
-#: velocitty/preferences.py:169
+#: velocitty/preferences.py:170
 msgid "Cursor Blinking"
 msgstr ""
 
-#: velocitty/preferences.py:170
+#: velocitty/preferences.py:171
 msgid "Follow System"
 msgstr ""
 
-#: velocitty/preferences.py:170
+#: velocitty/preferences.py:171
 msgid "Enabled"
 msgstr ""
 
-#: velocitty/preferences.py:170
+#: velocitty/preferences.py:171
 msgid "Disabled"
 msgstr ""
 
-#: velocitty/preferences.py:174
+#: velocitty/preferences.py:175
 msgid "Only in new tabs"
 msgstr ""
 
-#: velocitty/preferences.py:182
+#: velocitty/preferences.py:184
 msgid "Use System _Font"
 msgstr ""
 
-#: velocitty/preferences.py:195
+#: velocitty/preferences.py:197
 msgid "Font"
 msgstr ""
 
-#: velocitty/preferences.py:202
+#: velocitty/preferences.py:204
 msgid "Select Font"
 msgstr ""
 
@@ -342,178 +579,50 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: velocitty/shortcuts.py:13
-msgid "General"
-msgstr ""
-
-#: velocitty/shortcuts.py:16
-msgid "Close Tab"
-msgstr ""
-
-#: velocitty/shortcuts.py:17
-msgid "Customize Tab"
-msgstr ""
-
-#: velocitty/shortcuts.py:18
-msgid "View Custom Tabs"
-msgstr ""
-
-#: velocitty/shortcuts.py:19
-msgid "View All Tabs"
-msgstr ""
-
-#: velocitty/shortcuts.py:20
-msgid "Main Menu"
-msgstr ""
-
-#: velocitty/shortcuts.py:21
-msgid "Full Screen"
-msgstr ""
-
-#: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
-msgid "Keyboard Shortcuts"
-msgstr ""
-
-#: velocitty/shortcuts.py:24
-msgid "Quit"
-msgstr ""
-
-#: velocitty/shortcuts.py:27 velocitty/tab.py:498
-msgid "Copy"
-msgstr ""
-
-#: velocitty/shortcuts.py:28 velocitty/tab.py:500
-msgid "Paste"
-msgstr ""
-
-#: velocitty/shortcuts.py:30
-msgid "Find"
-msgstr ""
-
-#: velocitty/shortcuts.py:31
-msgid "Context Menu"
-msgstr ""
-
-#: velocitty/shortcuts.py:32 velocitty/window.py:432
-msgid "Zoom In"
-msgstr ""
-
-#: velocitty/shortcuts.py:33 velocitty/window.py:430
-msgid "Zoom Out"
-msgstr ""
-
-#: velocitty/shortcuts.py:34 velocitty/window.py:434
-msgid "Reset Zoom"
-msgstr ""
-
-#: velocitty/shortcuts.py:37
-msgid "Previous Tab"
-msgstr ""
-
-#: velocitty/shortcuts.py:38
-msgid "Next Tab"
-msgstr ""
-
-#: velocitty/shortcuts.py:39
-msgid "Last Active Tab"
-msgstr ""
-
-#: velocitty/shortcuts.py:40
-msgid "Move Tab Left"
-msgstr ""
-
-#: velocitty/shortcuts.py:41
-msgid "Move Tab Right"
-msgstr ""
-
-#: velocitty/shortcuts.py:42
-msgid "Switch to Tab 1"
-msgstr ""
-
-#: velocitty/shortcuts.py:43
-msgid "Switch to Tab 2"
-msgstr ""
-
-#: velocitty/shortcuts.py:44
-msgid "Switch to Tab 3"
-msgstr ""
-
-#: velocitty/shortcuts.py:45
-msgid "Switch to Tab 4"
-msgstr ""
-
-#: velocitty/shortcuts.py:46
-msgid "Switch to Tab 5"
-msgstr ""
-
-#: velocitty/shortcuts.py:47
-msgid "Switch to Tab 6"
-msgstr ""
-
-#: velocitty/shortcuts.py:48
-msgid "Switch to Tab 7"
-msgstr ""
-
-#: velocitty/shortcuts.py:49
-msgid "Switch to Tab 8"
-msgstr ""
-
-#: velocitty/shortcuts.py:50
-msgid "Switch to Tab 9"
-msgstr ""
-
-#: velocitty/shortcuts.py:51
-msgid "Switch to Tab 10"
-msgstr ""
-
-#: velocitty/tab.py:491
+#: velocitty/tab.py:492
 msgid "Open Link"
 msgstr ""
 
-#: velocitty/tab.py:499
-msgid "Copy Last Output"
-msgstr ""
-
-#: velocitty/tab.py:504
+#: velocitty/tab.py:505
 msgid "Find…"
 msgstr ""
 
-#: velocitty/window.py:79
+#: velocitty/window.py:77
 msgid "Leave Full Screen"
 msgstr ""
 
-#: velocitty/window.py:100
+#: velocitty/window.py:98
 msgid "About"
 msgstr ""
 
-#: velocitty/window.py:244
+#: velocitty/window.py:263
 msgid "Close Tab?"
 msgstr ""
 
-#: velocitty/window.py:258
+#: velocitty/window.py:277
 msgid "Some processes are still running."
 msgstr ""
 
-#: velocitty/window.py:259
+#: velocitty/window.py:278
 msgid "_Cancel"
 msgstr ""
 
-#: velocitty/window.py:260
+#: velocitty/window.py:279
 msgid "_Close"
 msgstr ""
 
-#: velocitty/window.py:404
+#: velocitty/window.py:468
 msgid "Follow System Style"
 msgstr ""
 
-#: velocitty/window.py:405
+#: velocitty/window.py:469
 msgid "Light Style"
 msgstr ""
 
-#: velocitty/window.py:406
+#: velocitty/window.py:470
 msgid "Dark Style"
 msgstr ""
 
-#: velocitty/window.py:610
+#: velocitty/window.py:674
 msgid "Close Window?"
 msgstr ""
