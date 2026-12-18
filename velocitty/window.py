@@ -52,13 +52,8 @@ class TermWindow(Adw.ApplicationWindow):
         self.set_title(_("Terminal"))
 
         self.tab_view = Adw.TabView()
-        # No shortcuts to go to or move a tab to the first or last position
-        shortcuts = Adw.TabViewShortcuts
-        self.tab_view.set_shortcuts(
-            shortcuts.CONTROL_TAB | shortcuts.CONTROL_SHIFT_TAB
-            | shortcuts.CONTROL_PAGE_UP | shortcuts.CONTROL_PAGE_DOWN
-            | shortcuts.CONTROL_SHIFT_PAGE_UP | shortcuts.CONTROL_SHIFT_PAGE_DOWN
-            | shortcuts.ALT_DIGITS | shortcuts.ALT_ZERO)
+        # The tab shortcuts are the window's own, so that they can be changed
+        self.tab_view.set_shortcuts(Adw.TabViewShortcuts.NONE)
         self.selected_page = None   # the tab in front, and the one that was in front before it
         self.previous_page = None
         self.tab_view.connect("notify::selected-page", self.on_page_selected)
@@ -157,8 +152,28 @@ class TermWindow(Adw.ApplicationWindow):
             "main-menu": lambda *_: self.menu_button.popup(),
             "last-tab": lambda *_: self.switch_to_previous(),
             "shortcuts": lambda *_: self.get_application().show_shortcuts(),
+            "next-tab": lambda *_: self.select_tab(1),
+            "previous-tab": lambda *_: self.select_tab(-1),
+            "move-tab-left": lambda *_: self.move_tab(-1),
+            "move-tab-right": lambda *_: self.move_tab(1),
+            "copy": lambda *_: self.tab_action("copy"),
+            "paste": lambda *_: self.tab_action("paste"),
+            "copy-last": lambda *_: self.tab_action("copy-last"),
+            "select-all": lambda *_: self.tab_action("select-all"),
+            "find": lambda *_: self.tab_action("find"),
+            "context-menu": lambda *_: self.tab_action("menu"),
+            "scroll-page-up": lambda *_: self.scroll(-1, True),
+            "scroll-page-down": lambda *_: self.scroll(1, True),
+            "scroll-top": lambda *_: self.scroll(-1, False),
+            "scroll-bottom": lambda *_: self.scroll(1, False),
         }.items():
             action = Gio.SimpleAction.new(name, None)
+            action.connect("activate", handler)
+            self.add_action(action)
+        for name, kind, handler in (
+                ("goto-tab", "i", lambda action, number: self.goto_tab(number.get_int32())),
+                ("send-text", "s", lambda action, text: self.send_text(text.get_string()))):
+            action = Gio.SimpleAction.new(name, GLib.VariantType(kind))
             action.connect("activate", handler)
             self.add_action(action)
 
@@ -333,6 +348,45 @@ class TermWindow(Adw.ApplicationWindow):
         page = self.previous_page
         if page is not None and page.get_child() is not None and self.tab_view.get_page_position(page) >= 0:
             self.tab_view.set_selected_page(page)
+
+    def select_tab(self, step):
+        """The next tab, or the previous one with -1. After the last comes the first."""
+        count = self.tab_view.get_n_pages()
+        page = self.tab_view.get_selected_page()
+        if count > 1 and page is not None:
+            position = (self.tab_view.get_page_position(page) + step) % count
+            self.tab_view.set_selected_page(self.tab_view.get_nth_page(position))
+
+    def move_tab(self, step):
+        page = self.tab_view.get_selected_page()
+        if page is not None:
+            self.tab_view.reorder_forward(page) if step > 0 else self.tab_view.reorder_backward(page)
+
+    def goto_tab(self, number):
+        """Tab number 1 is the first. A number past the last tab does nothing."""
+        if 0 < number <= self.tab_view.get_n_pages():
+            self.tab_view.set_selected_page(self.tab_view.get_nth_page(number - 1))
+
+    def tab_action(self, name):
+        tab = self.current_tab()
+        if tab is not None:
+            tab.actions.activate_action(name, None)
+
+    def send_text(self, text):
+        tab = self.current_tab()
+        if tab is not None:
+            tab.terminal.feed_child(text.encode())
+
+    def scroll(self, direction, by_page):
+        tab = self.current_tab()
+        if tab is None:
+            return
+        adjustment = tab.terminal.get_vadjustment()
+        if by_page:
+            value = adjustment.get_value() + direction * adjustment.get_page_size()
+        else:
+            value = adjustment.get_lower() if direction < 0 else adjustment.get_upper()
+        adjustment.set_value(value)
 
     def close_tab(self, tab):
         if tab is None or getattr(tab, "closing", False):
