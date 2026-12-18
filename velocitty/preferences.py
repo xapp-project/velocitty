@@ -6,6 +6,7 @@ from gi.repository import Adw, GObject, Gio, GLib, Gtk, Pango
 from xapp.util import l10n
 
 from velocitty import GETTEXT_DOMAIN
+from velocitty.keybindings_page import ShortcutsPage
 from velocitty.palette import display_name, list_palettes
 from velocitty.preview import PalettePreview
 from velocitty.shell import installed_shells
@@ -175,6 +176,7 @@ class Preferences(Adw.Window):
         group.add(folders)
         page.add(group)
         self.add_page(page, "shell")
+        self.add_page(ShortcutsPage(settings), "shortcuts")
         self.sidebar.select_row(self.sidebar.get_row_at_index(0))
 
     def font_row(self, settings):
@@ -244,6 +246,15 @@ class Preferences(Adw.Window):
         row.add_prefix(Gtk.Image(icon_name=page.get_icon_name()))
         row.name = name
         self.sidebar.append(row)
+
+    def show_page(self, name):
+        """Go to a page of the preferences by its name."""
+        row = self.sidebar.get_first_child()
+        while row is not None:
+            if getattr(row, "name", None) == name:
+                self.sidebar.select_row(row)
+                return
+            row = row.get_next_sibling()
 
     def on_row_selected(self, listbox, row):
         if row is not None:

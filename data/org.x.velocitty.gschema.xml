@@ -151,6 +151,11 @@
       <summary>Command to run at start</summary>
       <description>A command typed into each new terminal when it starts. The shell stays open afterwards.</description>
     </key>
+    <key name="keybindings" type="as">
+      <default>[]</default>
+      <summary>Changes to the keyboard shortcuts</summary>
+      <description>The shortcuts that were removed, changed or added, each as "key=action", for example "F2=unbind" or "&lt;Ctrl&gt;F5=new-tab". They are edited in Preferences.</description>
+    </key>
     <key name="search-match-case" type="b">
       <default>false</default>
       <summary>Match case when searching</summary>

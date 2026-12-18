@@ -1,5 +1,6 @@
 import os
 import shlex
+import sys
 import traceback
 
 import gi
@@ -23,11 +24,11 @@ from gi.repository import Adw, Gdk, Gio, Gtk
 from setproctitle import setproctitle
 from xapp.util import l10n
 
+from velocitty import keybindings
 from velocitty.custom_tab import CustomTabs
 from velocitty.config import VERSION
 from velocitty.palette import build_css, load_palette
 from velocitty.preferences import Preferences
-from velocitty.shortcuts import ShortcutsWindow
 from velocitty.window import TermWindow
 
 _ = l10n(GETTEXT_DOMAIN)
@@ -51,7 +52,8 @@ class TermApp(Adw.Application):
         self.settings = Gio.Settings.new(SETTINGS_SCHEMA)
         self.palette = None
         self.preferences = None
-        self.shortcuts = None
+        self.bindings = {}
+        self.bound_actions = set()
         self.custom_tabs = CustomTabs()
         self.launched = False
         self.provider = Gtk.CssProvider()
@@ -84,24 +86,24 @@ class TermApp(Adw.Application):
             action.connect("activate", handler)
             self.add_action(action)
 
-        for action, accels in {
-            "app.new-window": ["<Ctrl><Shift>n"],
-            "app.quit": ["<Ctrl><Shift>q"],
-            "app.preferences": ["<Ctrl>comma"],
-            "win.new-tab": ["<Ctrl><Shift>t"],
-            "win.close-tab": ["<Ctrl><Shift>w"],
-            "win.custom-tabs": ["F3"],
-            "win.overview": ["F4"],
-            "win.zoom-in": ["<Ctrl>plus", "<Ctrl>equal", "<Ctrl>KP_Add"],
-            "win.zoom-out": ["<Ctrl>minus", "<Ctrl>KP_Subtract"],
-            "win.zoom-reset": ["<Ctrl>0", "<Ctrl>KP_0"],
-            "win.fullscreen": ["F11"],
-            "win.customize-tab": ["F2"],
-            "win.main-menu": ["F10"],
-            "win.last-tab": ["<Ctrl>End"],
-            "win.shortcuts": ["<Ctrl><Shift>question"],
-        }.items():
-            self.set_accels_for_action(action, accels)
+        self.apply_keybindings()
+
+    # -- keybindings -------------------------------------------------------
+
+    def apply_keybindings(self):
+        """Set the accelerators from the defaults and the changes the user made to them."""
+        self.bindings, errors = keybindings.load(self.settings)
+        for error in errors:
+            print("velocitty: " + error, file=sys.stderr)
+        accels = {}
+        for trigger, (name, argument) in self.bindings.items():
+            accels.setdefault(keybindings.detailed_name(name, argument), []).append(trigger)
+        for action in self.bound_actions - accels.keys():
+            self.set_accels_for_action(action, [])
+        for action, triggers in accels.items():
+            self.set_accels_for_action(action, triggers)
+        self.bound_actions = set(accels)
+
 
     # -- settings ----------------------------------------------------------
 
@@ -114,6 +116,8 @@ class TermApp(Adw.Application):
     def on_settings_changed(self, settings, key):
         if key in ("palette", "color-scheme"):
             self.load_settings()
+        if key == keybindings.SETTING:
+            self.apply_keybindings()
         for window in self.get_windows():
             if isinstance(window, TermWindow):
                 window.apply_settings()
@@ -233,21 +237,16 @@ class TermApp(Adw.Application):
             tab.update_title()
         return 0
 
-    def show_preferences(self):
+    def show_preferences(self, page=None):
         if self.preferences is None:
             self.preferences = Preferences(self.settings, self.get_active_window())
             self.preferences.connect("close-request", self.on_preferences_closed)
+        if page:
+            self.preferences.show_page(page)
         self.preferences.present()
 
     def show_shortcuts(self):
-        if self.shortcuts is None:
-            self.shortcuts = ShortcutsWindow(self.get_active_window())
-            self.shortcuts.connect("close-request", self.on_shortcuts_closed)
-        self.shortcuts.present()
-
-    def on_shortcuts_closed(self, window):
-        self.shortcuts = None
-        return False
+        self.show_preferences("shortcuts")
 
     def on_preferences_closed(self, window):
         self.preferences = None

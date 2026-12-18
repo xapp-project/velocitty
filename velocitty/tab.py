@@ -488,15 +488,6 @@ class TermTab(Gtk.Overlay):
         self.actions.lookup_action("copy-last").set_enabled(False)
         self.insert_action_group("term", self.actions)
 
-        # The window can't reach the tab's actions, so the shortcuts live here
-        shortcuts = Gtk.ShortcutController(propagation_phase=Gtk.PropagationPhase.CAPTURE)
-        for accel, name in (("<Ctrl><Shift>c", "copy"), ("<Ctrl><Shift>v", "paste"),
-                            ("<Ctrl><Shift>f", "find"), ("<Ctrl><Shift>a", "select-all"),
-                            ("<Shift>F10", "menu"), ("Menu", "menu")):
-            shortcuts.add_shortcut(Gtk.Shortcut.new(Gtk.ShortcutTrigger.parse_string(accel),
-                                                    Gtk.NamedAction.new("term." + name)))
-        self.add_controller(shortcuts)
-
         self.link_menu = Gio.Menu()
         self.link_menu.append(_("Open Link"), "term.open-link")
         self.menu = Gio.Menu()
