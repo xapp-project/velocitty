@@ -335,7 +335,10 @@ class TermWindow(Adw.ApplicationWindow):
     def show_searchbar(self):
         page = self.tab_view.get_selected_page()
         tab = page.get_child()
-        tab.search_bar.open()
+        if tab.search_bar.get_reveal_child():
+            tab.search_bar.close()
+        else:
+            tab.search_bar.open()
 
     def switch_to_previous(self):
         """Back to the tab that was in front before this one, to go back and forth between two."""
