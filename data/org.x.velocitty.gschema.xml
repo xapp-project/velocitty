@@ -104,6 +104,12 @@
       <range min="5" max="200"/>
       <summary>Default rows</summary>
     </key>
+    <key name="background-opacity" type="d">
+      <default>1.0</default>
+      <range min="0.3" max="1.0"/>
+      <summary>Background opacity</summary>
+      <description>How solid the terminal background is: 1.0 is solid, lower lets the desktop show through. The text stays solid.</description>
+    </key>
     <key name="zoom" type="d">
       <default>1.0</default>
       <range min="0.5" max="4.0"/>

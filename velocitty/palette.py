@@ -162,8 +162,8 @@ BASE_CSS = Template("""
    this named color on the tab itself, so it can only be set this way. It is only
    used by the tab overview. */
 @define-color thumbnail_bg_color alpha($fg, 0.12);
-window.terminal { background-color: $bg; }
-.term-scroller { background-color: $bg; }
+window.terminal { background-color: $bga; }
+.term-scroller { background-color: $sbg; }
 window.terminal headerbar, window.terminal tabbar .box, window.terminal .search-bar,
 window.terminal revealer.top-bar > windowhandle { background-color: $tb; color: $tf; }
 window.terminal headerbar:backdrop, window.terminal tabbar .box:backdrop,
@@ -242,15 +242,22 @@ window.terminal.bell headerbar, window.terminal.bell headerbar:backdrop {
 SWATCH_CSS = Template(".custom-swatch.custom-$name, .color-bar.custom-$name { background-color: $color; }\n")
 
 
-def build_css(p):
-    """CSS for one scheme of a palette."""
+def build_css(p, opacity=1.0):
+    """CSS for one scheme of a palette, with the terminal background at the given opacity (text stays opaque)."""
     titlebar, titlebar_text = p["Titlebar"], p["TitlebarText"]
     # The overview is a step away from the terminal background (lighter on dark
     # palettes, darker on light ones), so the thumbnails stand out against it.
     overview = "color-mix(in srgb, %s 90%%, %s)" % (p["Background"], p["Foreground"])
 
-    css = BASE_CSS.substitute(bg=p["Background"], fg=p["Foreground"], tb=titlebar, tf=titlebar_text,
-                              ov=overview)
+    # Below full opacity only the window paints the background, with alpha (this covers the terminal's padding
+    # too). The terminal itself (see TermTab.apply_colors) and the layers in between stay transparent, otherwise
+    # their colors would stack and the result would be more opaque than the setting.
+    see_through = opacity < 1.0
+    css = BASE_CSS.substitute(bg=p["Background"], fg=p["Foreground"], tb=titlebar, tf=titlebar_text, ov=overview,
+                              bga="alpha(%s, %.2f)" % (p["Background"], opacity) if see_through else p["Background"],
+                              sbg="transparent" if see_through else p["Background"])
+    if see_through:
+        css += "window.terminal toolbarview, window.terminal tabview { background-color: transparent; }\n"
     for name in CUSTOM_COLORS:
         css += SWATCH_CSS.substitute(name=name, color=p[name.capitalize()])
 

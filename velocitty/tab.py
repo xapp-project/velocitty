@@ -190,7 +190,11 @@ class TermTab(Gtk.Overlay):
             return "Monospace 11"
 
     def apply_colors(self, p):
-        self.terminal.set_colors(rgba(p["Foreground"]), rgba(p["Background"]), terminal_colors(p))
+        background = rgba(p["Background"])
+        # Below full opacity the window paints the background (see palette.build_css), so the terminal draws none.
+        if self.settings.get_double("background-opacity") < 1.0:
+            background.alpha = 0.0
+        self.terminal.set_colors(rgba(p["Foreground"]), background, terminal_colors(p))
 
     def current_directory(self):
         """The directory for a new tab opened from this one, or None.
