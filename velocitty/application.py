@@ -99,6 +99,7 @@ class TermApp(Adw.Application):
             "win.customize-tab": ["F2"],
             "win.main-menu": ["F10"],
             "win.last-tab": ["<Ctrl>End"],
+            "win.search": ["<Ctrl><Shift>f"],
             "win.shortcuts": ["<Ctrl><Shift>question"],
         }.items():
             self.set_accels_for_action(action, accels)

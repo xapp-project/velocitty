@@ -115,6 +115,9 @@ class TermWindow(Adw.ApplicationWindow):
         self.overview.connect("notify::open", self.on_overview_open_changed)
         self.header.pack_end(Adw.TabButton(view=self.tab_view, action_name="win.overview"))
 
+        self.search_button = Gtk.Button(icon_name="xsi-search-symbolic", tooltip_text=_("Search for text"))
+        self.search_button.set_action_name("win.search")
+        self.header.pack_end(self.search_button)
         self.tab_bar = Adw.TabBar(view=self.tab_view, autohide=True)
         self.tab_bar.get_first_child().set_can_focus(False)
 
@@ -156,6 +159,7 @@ class TermWindow(Adw.ApplicationWindow):
             "custom-tabs": lambda *_: self.show_custom_tabs(),
             "main-menu": lambda *_: self.menu_button.popup(),
             "last-tab": lambda *_: self.switch_to_previous(),
+            "search": lambda *_: self.show_searchbar(),
             "shortcuts": lambda *_: self.get_application().show_shortcuts(),
         }.items():
             action = Gio.SimpleAction.new(name, None)
@@ -327,6 +331,14 @@ class TermWindow(Adw.ApplicationWindow):
             self.previous_page = self.selected_page
             self.selected_page = page
         self.refresh()
+
+    def show_searchbar(self):
+        page = self.tab_view.get_selected_page()
+        tab = page.get_child()
+        if tab.search_bar.get_reveal_child():
+            tab.search_bar.close()
+        else:
+            tab.search_bar.open()
 
     def switch_to_previous(self):
         """Back to the tab that was in front before this one, to go back and forth between two."""

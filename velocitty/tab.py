@@ -466,7 +466,10 @@ class TermTab(Gtk.Overlay):
     # -- search ------------------------------------------------------------
 
     def show_search(self):
-        self.search_bar.open()
+        if self.search_bar.get_reveal_child():
+            self.search_bar.close()
+        else:
+            self.search_bar.open()
 
     # -- actions and context menu ------------------------------------------
 
