@@ -102,6 +102,9 @@ class Preferences(Adw.Window):
         
         group = Adw.PreferencesGroup(title=_("Palette"))
         group.add(self.palette_chooser(settings))
+        opacity = spin_double_row(settings, "background-opacity", _("Background Opacity"), 0.3, 1.0, 0.05)
+        opacity.set_digits(2)
+        group.add(opacity)
         page.add(group)
 
         group = Adw.PreferencesGroup(title=_("Text"))

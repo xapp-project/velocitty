@@ -112,7 +112,7 @@ class TermApp(Adw.Application):
         self.apply_scheme()
 
     def on_settings_changed(self, settings, key):
-        if key in ("palette", "color-scheme"):
+        if key in ("palette", "color-scheme", "background-opacity"):
             self.load_settings()
         for window in self.get_windows():
             if isinstance(window, TermWindow):
@@ -122,7 +122,7 @@ class TermApp(Adw.Application):
         return self.palette["Dark" if Adw.StyleManager.get_default().get_dark() else "Light"]
 
     def apply_scheme(self):
-        self.provider.load_from_string(build_css(self.scheme()))
+        self.provider.load_from_string(build_css(self.scheme(), self.settings.get_double("background-opacity")))
         for window in self.get_windows():
             if isinstance(window, TermWindow):
                 window.apply_scheme()
