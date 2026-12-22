@@ -57,15 +57,37 @@ def strip_local_host(title):
     return title[len(prefix):].lstrip() if title.startswith(prefix) else title
 
 
+def process_directory(pid):
+    try:
+        return os.readlink("/proc/%d/cwd" % pid)
+    except OSError:
+        return None
+
+
+def foreground_shell_directory(pty, shell_pid):
+    """Get the local directory of the shell that owns the terminal."""
+    if pty is None:
+        return None
+    try:
+        pid = os.tcgetpgrp(pty.get_fd())
+    except OSError:
+        return None
+    if pid != shell_pid:
+        comm = _read_proc(pid, "comm").decode(errors="replace").strip()
+        if comm not in SHELLS:
+            return None
+    path = process_directory(pid)
+    return path if path and os.path.isdir(path) else None
+
+
 def untrim_path(title, shell_pid):
     """The prompt of bash, which the title follows, starts a path with ".../" (or "~/.../" inside
     the home folder) when it trims it (PROMPT_DIRTRIM). The titles do their own shortening, so
     give back the whole path."""
     if not title.startswith((".../", "~/.../")) or shell_pid is None:
         return title
-    try:
-        path = os.readlink("/proc/%d/cwd" % shell_pid)
-    except OSError:
+    path = process_directory(shell_pid)
+    if path is None:
         return title
     home = GLib.get_home_dir()
     if path == home or path.startswith(home + "/"):

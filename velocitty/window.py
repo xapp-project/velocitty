@@ -171,7 +171,7 @@ class TermWindow(Adw.ApplicationWindow):
     def new_tab(self, command=None, cwd=None, restore=None, at_end=False):
         current = self.current_tab()
         if cwd is None and current is not None:
-            cwd = current.current_directory()
+            cwd = current.current_directory(use_foreground_shell=True)
         tab = TermTab(self, self.app.settings, command, cwd, restore)
         tab.apply_colors(self.app.scheme())
         selected = self.tab_view.get_selected_page()
