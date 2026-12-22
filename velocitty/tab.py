@@ -14,7 +14,7 @@ from xapp.util import l10n
 from velocitty import GETTEXT_DOMAIN
 from velocitty.palette import rgba, terminal_colors
 from velocitty.searchbar import SearchBar
-from velocitty.shell import classify, shorten_path, strip_local_host, untrim_path
+from velocitty.shell import classify, foreground_shell_directory, shorten_path, strip_local_host, untrim_path
 
 _ = l10n(GETTEXT_DOMAIN)
 
@@ -192,11 +192,17 @@ class TermTab(Gtk.Overlay):
     def apply_colors(self, p):
         self.terminal.set_colors(rgba(p["Foreground"]), rgba(p["Background"]), terminal_colors(p))
 
-    def current_directory(self):
-        """The directory for a new tab opened from this one, or None.
+    def current_directory(self, *, use_foreground_shell=False):
+        """Get the local directory reported by the terminal.
 
-        Only a local directory that exists is safe to use: over ssh the shell
-        reports a path on the other machine."""
+        New tabs prefer the foreground shell's live directory because its last
+        report may be missing or stale. Reports from remote hosts are ignored.
+        """
+        if use_foreground_shell:
+            directory = foreground_shell_directory(self.terminal.get_pty(), self.shell_pid)
+            if directory is not None:
+                return directory
+
         uri = self.terminal.get_current_directory_uri()
         if not uri:
             return None
