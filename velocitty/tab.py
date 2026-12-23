@@ -480,6 +480,7 @@ class TermTab(Gtk.Overlay):
             "find": lambda *_: self.show_search(),
             "menu": lambda *_: self.popup_menu_at_cursor(),
             "open-link": lambda *_: self.open_link(self.link),
+            "copy-link": lambda *_: self.copy_link(),
         }
         for name, handler in handlers.items():
             action = Gio.SimpleAction.new(name, None)
@@ -499,6 +500,7 @@ class TermTab(Gtk.Overlay):
 
         self.link_menu = Gio.Menu()
         self.link_menu.append(_("Open Link"), "term.open-link")
+        self.link_menu.append(_("Copy Link Address"), "term.copy-link")
         self.menu = Gio.Menu()
         section = Gio.Menu()
         section.append(_("New Tab"), "win.new-tab")
@@ -544,6 +546,10 @@ class TermTab(Gtk.Overlay):
             launcher.launch_finish(result)
         except GLib.Error:
             pass   # nothing to open it, or cancelled
+
+    def copy_link(self):
+        if self.link:
+            self.get_clipboard().set(self.link)
 
     def popup_menu_at_cursor(self):
         """Shift+F10 or the Menu key: open the menu at the text cursor."""
