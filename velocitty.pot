@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-05 15:38+0000\n"
+"POT-Creation-Date: 2026-12-23 02:13+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,10 +17,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:274
+#: data/org.x.velocitty.desktop.in:2 velocitty/application.py:284
 #: velocitty/shortcuts.py:26 velocitty/tab.py:61 velocitty/tab.py:64
-#: velocitty/tab.py:391 velocitty/window.py:49 velocitty/window.py:68
-#: velocitty/window.py:128 velocitty/window.py:175
+#: velocitty/tab.py:401 velocitty/window.py:52 velocitty/window.py:71
+#: velocitty/window.py:132 velocitty/window.py:179
 msgid "Terminal"
 msgstr ""
 
@@ -37,13 +37,46 @@ msgid "terminal;command;prompt;shell;console;ssh;"
 msgstr ""
 
 #: data/org.x.velocitty.desktop.in:18 velocitty/shortcuts.py:15
-#: velocitty/tab.py:495 velocitty/window.py:95
+#: velocitty/tab.py:507 velocitty/window.py:98
 msgid "New Window"
 msgstr ""
 
 #: data/org.x.velocitty.desktop.in:22 velocitty/shortcuts.py:14
-#: velocitty/tab.py:494 velocitty/window.py:70 velocitty/window.py:94
+#: velocitty/tab.py:506 velocitty/window.py:73 velocitty/window.py:97
 msgid "New Tab"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:19 velocitty/window.py:76
+msgid "Custom Tabs"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:30
+msgid "Open"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
+#: velocitty/shortcuts.py:29 velocitty/tab.py:515
+msgid "Select All"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:78
+msgid "Already open"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:85 velocitty/customize.py:50
+msgid "Opens when the terminal launches"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:87 velocitty/customize.py:49
+msgid "Startup Tab"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:90
+msgid "Remove"
+msgstr ""
+
+#: velocitty/custom_tabs_page.py:131
+msgid "Select None"
 msgstr ""
 
 #: velocitty/customize.py:24
@@ -58,41 +91,8 @@ msgstr ""
 msgid "No Color"
 msgstr ""
 
-#: velocitty/customize.py:49 velocitty/custom_tabs_page.py:87
-msgid "Startup Tab"
-msgstr ""
-
-#: velocitty/customize.py:50 velocitty/custom_tabs_page.py:85
-msgid "Opens when the terminal launches"
-msgstr ""
-
-#: velocitty/custom_tabs_page.py:19 velocitty/window.py:73
-msgid "Custom Tabs"
-msgstr ""
-
-#: velocitty/custom_tabs_page.py:30
-msgid "Open"
-msgstr ""
-
-#: velocitty/custom_tabs_page.py:32 velocitty/custom_tabs_page.py:131
-#: velocitty/shortcuts.py:29 velocitty/tab.py:503
-msgid "Select All"
-msgstr ""
-
-#: velocitty/custom_tabs_page.py:78
-msgid "Already open"
-msgstr ""
-
-#: velocitty/custom_tabs_page.py:90
-msgid "Remove"
-msgstr ""
-
-#: velocitty/custom_tabs_page.py:131
-msgid "Select None"
-msgstr ""
-
 #: velocitty/preferences.py:75 velocitty/preferences.py:85
-#: velocitty/shortcuts.py:22 velocitty/window.py:98
+#: velocitty/shortcuts.py:22 velocitty/window.py:101
 msgid "Preferences"
 msgstr ""
 
@@ -370,7 +370,7 @@ msgstr ""
 msgid "Full Screen"
 msgstr ""
 
-#: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:99
+#: velocitty/shortcuts.py:23 velocitty/shortcuts.py:60 velocitty/window.py:102
 msgid "Keyboard Shortcuts"
 msgstr ""
 
@@ -378,11 +378,11 @@ msgstr ""
 msgid "Quit"
 msgstr ""
 
-#: velocitty/shortcuts.py:27 velocitty/tab.py:498
+#: velocitty/shortcuts.py:27 velocitty/tab.py:510
 msgid "Copy"
 msgstr ""
 
-#: velocitty/shortcuts.py:28 velocitty/tab.py:500
+#: velocitty/shortcuts.py:28 velocitty/tab.py:512
 msgid "Paste"
 msgstr ""
 
@@ -394,15 +394,15 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
-#: velocitty/shortcuts.py:32 velocitty/window.py:432
+#: velocitty/shortcuts.py:32 velocitty/window.py:442
 msgid "Zoom In"
 msgstr ""
 
-#: velocitty/shortcuts.py:33 velocitty/window.py:430
+#: velocitty/shortcuts.py:33 velocitty/window.py:440
 msgid "Zoom Out"
 msgstr ""
 
-#: velocitty/shortcuts.py:34 velocitty/window.py:434
+#: velocitty/shortcuts.py:34 velocitty/window.py:444
 msgid "Reset Zoom"
 msgstr ""
 
@@ -466,54 +466,58 @@ msgstr ""
 msgid "Switch to Tab 10"
 msgstr ""
 
-#: velocitty/tab.py:491
+#: velocitty/tab.py:502
 msgid "Open Link"
 msgstr ""
 
-#: velocitty/tab.py:499
+#: velocitty/tab.py:503
+msgid "Copy Link Address"
+msgstr ""
+
+#: velocitty/tab.py:511
 msgid "Copy Last Output"
 msgstr ""
 
-#: velocitty/tab.py:504
+#: velocitty/tab.py:516
 msgid "Find…"
 msgstr ""
 
-#: velocitty/window.py:79
+#: velocitty/window.py:82
 msgid "Leave Full Screen"
 msgstr ""
 
-#: velocitty/window.py:100
+#: velocitty/window.py:103
 msgid "About"
 msgstr ""
 
-#: velocitty/window.py:244
+#: velocitty/window.py:248
 msgid "Close Tab?"
 msgstr ""
 
-#: velocitty/window.py:258
+#: velocitty/window.py:262
 msgid "Some processes are still running."
 msgstr ""
 
-#: velocitty/window.py:259
+#: velocitty/window.py:263
 msgid "_Cancel"
 msgstr ""
 
-#: velocitty/window.py:260
+#: velocitty/window.py:264
 msgid "_Close"
 msgstr ""
 
-#: velocitty/window.py:404
+#: velocitty/window.py:414
 msgid "Follow System Style"
 msgstr ""
 
-#: velocitty/window.py:405
+#: velocitty/window.py:415
 msgid "Light Style"
 msgstr ""
 
-#: velocitty/window.py:406
+#: velocitty/window.py:416
 msgid "Dark Style"
 msgstr ""
 
-#: velocitty/window.py:610
+#: velocitty/window.py:620
 msgid "Close Window?"
 msgstr ""
