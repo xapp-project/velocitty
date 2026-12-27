@@ -1,3 +1,5 @@
+import os
+
 import gi
 
 gi.require_version("Gtk", "4.0")
@@ -152,11 +154,8 @@ class Preferences(Adw.Window):
 
         page = Adw.PreferencesPage(title=_("Shell"), icon_name="xsi-utilities-terminal-symbolic")
         group = Adw.PreferencesGroup(title=_("Shell"))
-        shells = [("", _("System Default"))] + [(path, name) for path, name in installed_shells()]
-        current = settings.get_string("shell")
-        if current and current not in [path for path, _name in shells]:
-            shells.append((current, current))  # no longer installed, keep showing the choice
-        group.add(choice_row(settings, "shell", _("Shell"), shells))
+        for row in self.shell_rows(settings):
+            group.add(row)
 
         command = entry_row(settings, "startup-command", _("Startup Command"), "fastfetch; echo;")
         command.set_subtitle(_("Command to run at start"))
@@ -176,6 +175,44 @@ class Preferences(Adw.Window):
         page.add(group)
         self.add_page(page, "shell")
         self.sidebar.select_row(self.sidebar.get_row_at_index(0))
+
+    def shell_rows(self, settings):
+        shells = [("", _("System Default"))] + list(installed_shells())
+        current = settings.get_string("shell")
+        is_custom = bool(current) and current not in [path for path, _name in shells]
+        other = len(shells)
+        combo = Adw.ComboRow(title=_("Shell"), model=Gtk.StringList.new(
+            [label for _value, label in shells] + [_("Other…")]))
+        combo.set_selected(other if is_custom else
+                           [value for value, _label in shells].index(current) if current else 0)
+
+        entry = Adw.EntryRow(title=_("Shell Path"), text=current if is_custom else "", visible=is_custom)
+
+        def validate():
+            path = os.path.expanduser(entry.get_text().strip())
+            if path and not (os.path.isfile(path) and os.access(path, os.X_OK)):
+                entry.add_css_class("error")
+            else:
+                entry.remove_css_class("error")
+
+        def selected(combo, _param):
+            index = combo.get_selected()
+            entry.set_visible(index == other)
+            if index == other:
+                entry.grab_focus()
+                if entry.get_text().strip():
+                    settings.set_string("shell", entry.get_text().strip())
+            else:
+                settings.set_string("shell", shells[index][0])
+
+        def typed(entry):
+            validate()
+            settings.set_string("shell", entry.get_text().strip())
+
+        combo.connect("notify::selected", selected)
+        entry.connect("changed", typed)
+        validate()
+        return combo, entry
 
     def font_row(self, settings):
         """The "Use System Font" switch, with the custom font in its expanded part."""
