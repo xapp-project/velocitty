@@ -135,9 +135,12 @@ class TermTab(Gtk.Overlay):
         return self.terminal.grab_focus()
 
     def shell_argv(self):
-        shell = self.settings.get_string("shell")
-        if not shell or not os.access(shell, os.X_OK):
+        shell = os.path.expanduser(self.settings.get_string("shell").strip())
+        if not shell or not os.path.isfile(shell) or not os.access(shell, os.X_OK):
             shell = os.environ.get("SHELL", "/bin/bash")
+        if self.pending_command and os.path.basename(shell) in ("zsh", "ksh", "dash", "sh", "tcsh", "csh"):
+            startup, self.pending_command = self.pending_command, ""
+            return [shell, "-i", "-c", "%s\nexec %s" % (startup, shlex.quote(shell))]
         if self.pending_command and os.path.basename(shell) == "fish":
             startup, self.pending_command = self.pending_command, ""
             return [shell, "--init-command", startup]
