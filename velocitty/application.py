@@ -75,7 +75,7 @@ class TermApp(Adw.Application):
         self.load_settings()
 
         for name, handler in {
-            "new-window": lambda *_: self.new_window(),
+            "new-window": lambda *_: self.new_window_here(),
             "preferences": lambda *_: self.show_preferences(),
             "about": lambda *_: self.show_about(),
             "quit": lambda *_: self.quit_app(),
@@ -134,6 +134,12 @@ class TermApp(Adw.Application):
         window.new_tab(command, cwd)
         window.present()
         return window
+
+    def new_window_here(self):
+        """A new window in the directory of the current tab of the front window, like a new tab."""
+        front = self.front_window()
+        tab = front.current_tab() if front else None
+        return self.new_window(cwd=tab.current_directory() if tab else None)
 
     def empty_window(self):
         """A window with no tab yet, for one dragged out of another."""
