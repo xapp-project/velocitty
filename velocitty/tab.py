@@ -474,6 +474,7 @@ class TermTab(Gtk.Overlay):
         self.actions = Gio.SimpleActionGroup()
         handlers = {
             "copy": lambda *_: self.terminal.copy_clipboard(),
+            "copy-menu": lambda *_: self.terminal.copy_clipboard(),
             "paste": lambda *_: self.paste(),
             "copy-last": lambda *_: self.copy_last_output(),
             "select-all": lambda *_: self.terminal.select_all(),
@@ -505,7 +506,10 @@ class TermTab(Gtk.Overlay):
         section.append(_("New Window"), "app.new-window")
         self.menu.append_section(None, section)
         section = Gio.Menu()
-        section.append(_("Copy"), "term.copy")
+        item = Gio.MenuItem.new(_("Copy"), "term.copy-menu")
+        # Set the accelerator explicitly because the menu and keyboard shortcut use different actions.
+        item.set_attribute_value("accel", GLib.Variant("s", "<Ctrl><Shift>c"))
+        section.append_item(item)
         section.append(_("Copy Last Output"), "term.copy-last")
         section.append(_("Paste"), "term.paste")
         self.menu.append_section(None, section)
@@ -560,7 +564,7 @@ class TermTab(Gtk.Overlay):
         GLib.idle_add(self.window.focus_terminal)
 
     def popup_menu(self, x, y, height=1):
-        self.actions.lookup_action("copy").set_enabled(self.terminal.get_has_selection())
+        self.actions.lookup_action("copy-menu").set_enabled(self.terminal.get_has_selection())
         has_link = self.link is not None
         if has_link:
             self.menu.insert_section(0, None, self.link_menu)
